@@ -1,0 +1,921 @@
+{
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  // Manual offers grouped by trader ID. Always injected on top of auto-routing.
+  // Each offer supports rouble price, barter items, stack count, loyalty level, durability, and explicit children.
+  // If no price and no barter items are specified, falls back to the item's handbook price.
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  "ManualOffers": [
+    {
+      // PRAPOR
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      "Id": "54cb50c76803fa8b248b4571",
+      "Offers": [
+        {
+          "Tpl": "5ede474b0c226a66f5402622", // 40x46mm M381 (HE) grenade
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 3 } ] // GP
+        },
+        {
+          "Tpl": "5ede47405b097655935d7d16", // 40x46mm M441 (HE) grenade
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 3 } ] // GP
+        },
+        {
+          "Tpl": "5f0c892565703e5c461894e9", // 40x46mm M433 (HEDP) grenade
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 2 } ] // GP
+        },
+        {
+          "Tpl": "5ede475b549eed7c6d5c18fb", // 40x46mm M386 (HE) grenade
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 1 } ] // GP
+        },
+        {
+          "Tpl": "5ede4739e0350d05467f73e8", // 40x46mm M406 (HE) grenade
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 1 } ] // GP
+        }
+      ]
+    },
+    {
+      // THERAPIST
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      "Id": "54cb57776803fa99248b456e",
+      "Offers": []
+    },
+    {
+      // PEACEKEEPER
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      "Id": "5935c25fb3acc3127c3d8cd9",
+      "Offers": [
+        { // 1x Plexiglass <= 1x Ram stick
+          "Tpl": "59e366c186f7741778269d85", "BarterItems": [ { "Tpl": "57347baf24597738002c6178", "Count": 1 } ] }
+      ]
+    },
+    {
+      // SKIER
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      "Id": "58330581ace78e27b8b10cee",
+      "Offers": [
+        { // 5.11 Tactical Hexgrid plate carrier <= 4 GP
+          "Tpl": "5fd4c474dd870108a754b241", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 4 } ] },
+        { // Hexatac HPC Plate Carrier (MultiCam Black) <= 4 GP
+          "Tpl": "63737f448b28897f2802b874", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 4 } ] },
+        { // Hexatac HPC Plate Carrier (MultiCam) <= 4 GP
+          "Tpl": "67ab2eecfe82855dcc0f2af6", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 4 } ] },
+        { // 6B2 body armor (Flora) <= 6 GP
+          "Tpl": "5df8a2ca86f7740bfe6df777", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 6 } ] },
+        { // HighCom Trooper TFO body armor (Coyote) <= 13 GP
+          "Tpl": "67ab2f94dafe3b22670c912c", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 13 } ] },
+        { // HighCom Trooper TFO body armor (MultiCam) <= 13 GP
+          "Tpl": "5c0e655586f774045612eeb2", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 13 } ] },
+        { // LBT-6094A Slick Plate Carrier (Black) <= 13 GP
+          "Tpl": "5e4abb5086f77406975c9342", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 13 } ] },
+        { // LBT-6094A Slick Plate Carrier (Coyote Tan) <= 13 GP
+          "Tpl": "6038b4b292ec1c3103795a0b", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 13 } ] },
+        { // LBT-6094A Slick Plate Carrier (Olive Drab) <= 13 GP
+          "Tpl": "6038b4ca92ec1c3103795a0d", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 13 } ] },
+        { // NPP KlASS Kora-Kulon body armor (Black) <= 9 GP
+          "Tpl": "64be79c487d1510151095552", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 9 } ] },
+        { // NPP KlASS Kora-Kulon body armor (EMR) <= 9 GP
+          "Tpl": "64be79e2bf8412471d0d9bcc", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 9 } ] },
+        { // BNTI Module-3M body armor <= 12 GP
+          "Tpl": "59e7635f86f7742cbf2c1095", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 12 } ] },
+        { // Interceptor OTV body armor (UCP) <= 16 GP
+          "Tpl": "64abd93857958b4249003418", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 16 } ] },
+        { // Interceptor OTV body armor (Woodland) <= 16 GP
+          "Tpl": "68a89942431252e29a02dbf6", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 16 } ] },
+        { // PACA Soft Armor <= 12 GP
+          "Tpl": "5648a7494bdc2d9d488b4583", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 12 } ] },
+        { // PACA Soft Armor (Rivals Edition) <= 12 GP
+          "Tpl": "607f20859ee58b18e41ecd90", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 12 } ] },
+        { // BNTI Kirasa-N body armor <= 19 GP
+          "Tpl": "5b44d22286f774172b0c9de8", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 19 } ] },
+        { // BNTI Kirasa-N body armor (Green) <= 19 GP
+          "Tpl": "67ab2f28dafe3b22670c9116", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 19 } ] },
+        { // BNTI Zhuk body armor (Press) <= 24 GP
+          "Tpl": "5c0e5edb86f77461f55ed1f7", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 24 } ] },
+       // { // 6B13 assault armor (EMR) <= 22 GP
+       //   "Tpl": "5c0e53c886f7747fa141986d", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 22 } ] },
+        { // 6B13 assault armor (Flora) <= 22 GP
+          "Tpl": "5c0e51be86f774598e797894", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 22 } ] },
+        { // DRD body armor <= 18 GP
+          "Tpl": "62a09d79de7ac81993580530", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 18 } ] },
+        { // MF-UNTAR body armor <= 18 GP
+          "Tpl": "5ab8e4ed86f7742d8e50c7fa", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 18 } ] },
+        { // NFM THOR Concealable Reinforced Vest body armor <= 27 GP
+          "Tpl": "609e8540d5c319764c2bc2e9", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 27 } ] },
+        { // NFM THOR Concealable Reinforced Vest body armor (Head Eyes) <= 27 GP
+          "Tpl": "68a89146212dbbeead0d5636", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 27 } ] },
+        { // 6B23-1 body armor (EMR) <= 25 GP
+          "Tpl": "5c0e5bab86f77461f55ed1f3", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 25 } ] },
+        { // 6B23-2 body armor (Mountain Flora) <= 25 GP
+          "Tpl": "5c0e57ba86f7747fa141986d", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 25 } ] },
+        { // NPP KlASS Korund-VM body armor (Black) <= 30 GP
+          "Tpl": "5f5f41476bdad616ad46d631", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 30 } ] },
+        { // NPP KlASS Korund-VM body armor (Kamysh) <= 30 GP
+          "Tpl": "68a97093431252e29a02dc06", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 30 } ] },
+        { // 6B45 body armor <= 31 GP
+          "Tpl": "68948a95d8f2b85fb705e2a6", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // BNTI Gzhel-K body armor <= 31 GP
+          "Tpl": "5ab8e79e86f7742d8b372e78", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // BNTI Zhuk body armor (EMR) <= 31 GP
+          "Tpl": "5c0e625a86f7742d77340f62", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // 6B13 M assault armor (Christmas Edition) <= 31 GP
+          "Tpl": "674d91ce6e862d5a95059ed6", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // 6B13 M assault armor (Killa Edition) <= 31 GP
+          "Tpl": "5c0e541586f7747fa54205c9", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // FORT Defender-2 body armor <= 31 GP
+          "Tpl": "5e9dacf986f774054d6b89f4", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // FORT Redut-M body armor <= 40 GP
+          "Tpl": "5ca2151486f774244a3b8d30", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 40 } ] },
+        { // FORT Redut-M body armor (SK Woodland) <= 40 GP
+          "Tpl": "67ab2f5adafe3b22670c911f", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 40 } ] },
+        { // IOTV Gen4 body armor (Assault Kit, MultiCam) <= 40 GP
+          "Tpl": "5b44cf1486f77431723e3d05", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 40 } ] },
+        { // IOTV Gen4 body armor (High Mobility Kit, MultiCam) <= 40 GP
+          "Tpl": "5b44d0de86f774503d30cba8", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 40 } ] },
+        { // 6B43 Zabralo-Sh body armor (EMR) <= 44 GP
+          "Tpl": "545cdb794bdc2d3a198b456a", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 44 } ] },
+        { // NFM THOR Integrated Carrier body armor <= 44 GP
+          "Tpl": "60a283193cb70855c43a381d", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 44 } ] },
+        { // FORT Redut-T5 body armor (Smog) <= 49 GP
+          "Tpl": "5ca21c6986f77479963115a7", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 49 } ] },
+        { // IOTV Gen4 body armor (Full Protection Kit, MultiCam) <= 49 GP
+          "Tpl": "5b44cd8b86f774503d30cba2", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 49 } ] },
+        { // Azimut SS Khamelion chest harness (Olive) <= 3 GP
+          "Tpl": "63611865ba5b90db0c0399d1", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 3 } ] },
+        { // Crye Precision JPC Plate Carrier (MultiCam) <= 10 GP
+          "Tpl": "693fd0e9deee848f70054999", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] },
+        { // Eagle Allied Industries MBSS plate carrier (Coyote Brown) <= 7 GP
+          "Tpl": "64a5366719bab53bd203bf33", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 7 } ] },
+        { // S&S Precision PlateFrame plate carrier (Goons Edition) <= 11 GP
+          "Tpl": "628b9784bcf6e2659e09b8a2", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 11 } ] },
+        { // Tac-Kek JayPC plate carrier (Black) <= 7 GP
+          "Tpl": "693fd1200ec97e98040bd3f9", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 7 } ] },
+        { // Tac-Kek JayPC plate carrier (OD Green) <= 8 GP
+          "Tpl": "693fd13aa490096a05028cc8", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 8 } ] },
+        { // Tasmanian Tiger Plate Carrier MKIII (Coyote Brown) <= 8 GP
+          "Tpl": "66b6295a8ca68c6461709efa", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 8 } ] },
+        { // Tasmanian Tiger SK plate carrier (MultiCam Black) <= 6 GP
+          "Tpl": "628cd624459354321c4b7fa2", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 6 } ] },
+        { // WARTECH TV-110 plate carrier (Coyote) <= 15 GP
+          "Tpl": "5c0e746986f7741453628fe5", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] },
+        { // WARTECH TV-115 plate carrier (Olive Drab) <= 13 GP
+          "Tpl": "64a536392d2c4e6e970f4121", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 13 } ] },
+        { // 5.11 Tactical TacTec plate carrier (Ranger Green) <= 17 GP
+          "Tpl": "5b44cad286f77402a54ae7e5", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 17 } ] },
+        { // 5.11 Tactical TacTec plate carrier (Storm) <= 17 GP
+          "Tpl": "67ab4b2d6f7ae4aa550bbcf6", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 17 } ] },
+        { // Crye Precision AVS plate carrier (Tagilla Edition) <= 16 GP
+          "Tpl": "609e860ebd219504d8507525", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 16 } ] },
+        { // Spiritus Systems LV-119 Plate Carrier (Black Division V2) <= 19 GP
+          "Tpl": "689479eb30cc5ba7be00f5ff", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 19 } ] },
+        { // ANA Tactical M1 plate carrier (Olive Drab) <= 25 GP
+          "Tpl": "5c0e722886f7740458316a57", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 25 } ] },
+        { // Ars Arma A18 Skanda plate carrier (MultiCam) <= 26 GP
+          "Tpl": "5d5d87f786f77427997cfaef", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 26 } ] },
+        { // Eagle Industries MMAC plate carrier (Ranger Green) <= 24 GP
+          "Tpl": "61bc85697113f767765c7fe7", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 24 } ] },
+        { // Shellback Tactical Banshee plate carrier (A-TACS AU) <= 24 GP
+          "Tpl": "639343fce101f4caa40a4ef3", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 24 } ] },
+        { // Crye Precision AVS plate carrier (MultiCam) <= 23 GP
+          "Tpl": "67ab49aab9c7a1e18c095686", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 23 } ] },
+        { // Crye Precision AVS plate carrier (Ranger Green) <= 23 GP
+          "Tpl": "544a5caa4bdc2d1a388b4568", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 23 } ] },
+        { // 6B5-16 Zh-86 Uley armored rig (Khaki) <= 17 GP
+          "Tpl": "5c0e3eb886f7742015526062", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 17 } ] },
+        { // ECLiPSE RBAV-AF plate carrier (Ranger Green) <= 28 GP
+          "Tpl": "628dc750b910320f4c27a732", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 28 } ] },
+        { // First Spear Strandhogg plate carrier (ABUPAT) <= 27 GP
+          "Tpl": "68a85ab8ef22d08bf401fa68", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 27 } ] },
+        { // First Spear Strandhogg plate carrier (Ranger Green) <= 27 GP
+          "Tpl": "61bcc89aef0f505f0c6cd0fc", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 27 } ] },
+        { // Stich Profi Plate Carrier V2 (Black) <= 28 GP
+          "Tpl": "66b6296d7994640992013b17", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 28 } ] },
+        { // Stich Profi Plate Carrier V2 (MARPAT Woodland) <= 28 GP
+          "Tpl": "68a99207aa809946e507c2f6", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 28 } ] },
+        { // 6B3TM-01 armored rig (Khaki) <= 20 GP
+          "Tpl": "5d5d646386f7742797261fd9", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] },
+        { // ANA Tactical M2 plate carrier (EMR) <= 31 GP
+          "Tpl": "5ab8dced86f774646209ec87", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // ANA Tactical M2 plate carrier (MultiCam Alpine) <= 31 GP
+          "Tpl": "69412e5573dcf473e50be464", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // Ars Arma CPC MOD.1 plate carrier (A-TACS FG) <= 32 GP
+          "Tpl": "5e4ac41886f77406a511c9a8", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 32 } ] },
+        { // Crye Precision CPC plate carrier (Goons Edition) <= 31 GP
+          "Tpl": "628b9c7d45122232a872358f", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // NPP KlASS Bagariy plate carrier (EMR) <= 32 GP
+          "Tpl": "628d0618d1ba6e4fa07ce5a4", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 32 } ] },
+        { // Stich Profi Stich Defense mod.2 plate carrier (MultiCam) <= 30 GP
+          "Tpl": "66b6295178bbc0200425f995", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 30 } ] },
+        { // 6B5-15 Zh-86 Uley armored rig (Flora) <= 23 GP
+          "Tpl": "5c0e446786f7742013381639", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 23 } ] },
+        { // CQC Osprey MK4A plate carrier (Assault, MTP) <= 35 GP
+          "Tpl": "60a3c70cde5f453f634816a3", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 35 } ] },
+        { // Ferro Concepts FCPC V5 Plate Carrier (Black Division) <= 28 GP
+          "Tpl": "689479cb47e5acd1e10be986", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 28 } ] },
+        { // Spiritus Systems LV-119 Plate Carrier (Black Division V1) <= 31 GP
+          "Tpl": "689479a4a733b1602007e2eb", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 31 } ] },
+        { // 6B45 armored rig (Assault) <= 35 GP
+          "Tpl": "68948b118c57a8a52301d7ae", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 35 } ] },
+        { // 6B45 armored rig (General Purpose) <= 35 GP
+          "Tpl": "68948ad72c87773b9f06d73f", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 35 } ] },
+        { // 6B45 armored rig (Medic) <= 35 GP
+          "Tpl": "68948aebd8f2b85fb705e2b0", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 35 } ] },
+        { // CQC Osprey MK4A plate carrier (Protection, MTP) <= 45 GP
+          "Tpl": "60a3c68c37ea821725773ef5", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 45 } ] },
+        { // First Spear Siege-R Optimized M.A.S.S. Plate Carrier (Black Division) <= 50 GP
+          "Tpl": "68947a4be4bf255d1b0ca746", "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 50 } ] }
+      ]
+    },
+    {
+      // MECHANIC
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      "Id": "5a7c2eca46aef81a7ca2145d",
+      "Offers": []
+    },
+    {
+      // RAGMAN
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      "Id": "5ac3b934156ae10c4430e83c",
+      "Offers": [
+        {
+          "Tpl": "572b7adb24597762ae139821",
+        },
+        {
+          "Tpl": "5fd4c5477a8d854fa0105061",
+        },
+        {
+          "Tpl": "64be7095047e826eae02b0c1",
+        }
+      ]
+    },
+    {
+      // JAEGER
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      "Id": "5c0647fdd443bc2504c2d371",
+      "Offers": [
+       /* {
+          // Tripwire installation kit
+          "Tpl": "666b11055a706400b717cfa5",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 24642,
+        },
+        {
+          // Wifi Camera
+          "Tpl": "5b4391a586f7745321235ab2",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 40000,
+        },
+        {
+          // Leatherman multitool
+          "Tpl": "544fb5454bdc2df8738b456a",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 20000,
+        },
+        {
+          // Weapon Repair Kit
+          "Tpl": "5910968f86f77425cf569c32",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 100000,
+          "Children": [],
+          "BarterItems": []
+        },
+        {
+          // Body Armor Repair Kit
+          "Tpl": "591094e086f7747caa7bb2ef",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 600000,
+          "Children": [],
+          "BarterItems": []
+        },*/
+        {
+          // Metal Fuel Tank
+          "Tpl": "5d1b36a186f7742523398433",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 50000,
+          "Children": [],
+          "BarterItems": []
+        },
+      ]
+    },
+    {
+      // REF
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      "Id": "6617beeaa9cfa777ca915b7c",
+      "Offers": [
+        {
+          // Key Tool -> 100k
+          "Tpl": "59fafd4b86f7745ca07e1232",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 100000,
+        },
+        {
+          // Key Case
+          "Tpl": "67d3ed3271c17ff82e0a5b0b",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 25 } // GP
+          ]
+        },
+        {
+          // Keycard holder case -> 25x GP
+          "Tpl": "619cbf9e0a7c3a1a2731940a",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 25 }
+          ]
+        },
+        {
+          // Documents Case -> 100k
+          "Tpl": "590c60fc86f77412b13fddcf",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 100000,
+        },
+        {
+          // Medicine Case
+          "Tpl": "5aafbcd986f7745e590fff23",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 50 } // GP
+          ]
+        },
+        {
+          // Pistol case -> 10x GP
+          "Tpl": "567143bf4bdc2d1a0f8b4567",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 }
+          ]
+        },
+        {
+          // Dogtag Case -> 25x GP
+          "Tpl": "5c093e3486f77430cb02e593",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 25 }
+          ]
+        },
+        {
+          // Ammunition Case -> 25x GP
+          "Tpl": "5aafbde786f774389d0cbc0f",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 25 }
+          ]
+        },
+        {
+          // Grenade Case -> 25x GP
+          "Tpl": "5e2af55f86f7746d4159f07c",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 25 }
+          ]
+        },
+        {
+          // Magazine Case -> 25 x GP
+          "Tpl": "5c127c4486f7745625356c13",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 25 }
+          ]
+        },
+        {
+          // Mr. Holodilnick thermal bag
+          "Tpl": "5c093db286f7740a1b2617e3",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 50 } // GP
+          ]
+        },
+        {
+          // Money Case
+          "Tpl": "59fb016586f7746d0d4b423a",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 50 } // GP
+          ]
+        },
+        {
+          // Ballistic Plate Case -> 100x GP
+          "Tpl": "67600929bd0a0549d70993f6",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 100 }
+          ]
+        },
+        {
+          // SICC organizational pouch -> 200x GP + 1x Documents Case
+          "Tpl": "5d235bb686f77443f4331278",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "590c60fc86f77412b13fddcf", "Count": 1 },
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 200 }
+          ]
+        },
+        {
+          // Injector Case -> 200x GP
+          "Tpl": "619cbf7d23893217ec30b689",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 200 }
+          ]
+        },
+        {
+          // Item Case -> 100 x GP
+          "Tpl": "59fb042886f7746c5005a7b2",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 100 }
+          ]
+        },
+        {
+          // THICC Item Case -> 1x Item Case + 200x GP
+          "Tpl": "5c0a840b86f7742ffa4f2482",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "59fb042886f7746c5005a7b2", "Count": 1 },
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 200 }
+          ]
+        },
+        {
+          // Weapon Case -> 100x GP
+          "Tpl": "59fb023c86f7746d0d4b423c",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 100 }
+          ]
+        },
+        {
+          // THICC Weapon Case -> 1x Weapon Case + 200x GP
+          "Tpl": "5b6d9ce188a4501afc1b2b25",
+          "StackCount": -1,
+          "LoyaltyLevel": 1,
+          "Durability": 100,
+          "PriceRoubles": 0,
+          "BarterItems": [
+            { "Tpl": "59fb023c86f7746d0d4b423c", "Count": 1 },
+            { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 200 }
+          ]
+        },
+        {
+          // Secure Container Alpha -> 1 Lega
+          "Tpl": "544a11ac4bdc2d470e8b456a",
+          "BarterItems": [
+            { "Tpl": "6656560053eaaa7a23349c86", "Count": 1 }
+          ]
+        },
+        {
+          // Secure Container Beta -> SC Alpha + 5 Lega
+          "Tpl": "5857a8b324597729ab0a0e7d",
+          "BarterItems": [
+            { "Tpl": "544a11ac4bdc2d470e8b456a", "Count": 1 },
+            { "Tpl": "6656560053eaaa7a23349c86", "Count": 5 }
+          ]
+        },
+        {
+          // Secure Container Epsilon -> SC Beta + 10 Lega
+          "Tpl": "59db794186f77448bc595262",
+          "BarterItems": [
+            { "Tpl": "5857a8b324597729ab0a0e7d", "Count": 1 },
+            { "Tpl": "6656560053eaaa7a23349c86", "Count": 10 }
+          ]
+        },
+        {
+          // Secure Container Gamma -> SC Epsilon + 20 Lega
+          "Tpl": "5857a8bc2459772bad15db29",
+          "BarterItems": [
+            { "Tpl": "59db794186f77448bc595262", "Count": 1 },
+            { "Tpl": "6656560053eaaa7a23349c86", "Count": 20 }
+          ]
+        },
+        {
+          // Secure Container Theta -> SC Gamma + 30 Lega
+          "Tpl": "664a55d84a90fc2c8a6305c9",
+          "BarterItems": [
+            { "Tpl": "5857a8bc2459772bad15db29", "Count": 1 },
+            { "Tpl": "6656560053eaaa7a23349c86", "Count": 30 }
+          ]
+        },
+        {
+          // Secure Container Kappa -> SC Theta + 40 Lega
+          "Tpl": "5c093ca986f7740a1867ab12",
+          "BarterItems": [
+            { "Tpl": "664a55d84a90fc2c8a6305c9", "Count": 1 },
+            { "Tpl": "6656560053eaaa7a23349c86", "Count": 40 }
+          ]
+        },
+        {
+          // Secure Container Kappa Desecrated -> SC Kappa + 50 Lega
+          "Tpl": "676008db84e242067d0dc4c9",
+          "BarterItems": [
+            { "Tpl": "5c093ca986f7740a1867ab12", "Count": 1 },
+            { "Tpl": "6656560053eaaa7a23349c86", "Count": 50 }
+          ]
+        },
+        {
+          // Graphics Card -> 5 Lega
+          "Tpl": "57347ca924597744596b4e71",
+          "BarterItems": [
+            { "Tpl": "6656560053eaaa7a23349c86", "Count": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      // SABLE
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      "Id": "fa363fc015e07b5f7828c9f7",
+      "Offers": [
+
+        // FACECOVERS
+        {
+          // Death Shadow lightweight armored mask
+          "Tpl": "6570aead4d84f81fd002a033", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // Death Shadow lightweight armored mask (Gold)
+          "Tpl": "68a9b821cdf661cc5a0626c6", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // Death Shadow lightweight armored mask (Gray)
+          "Tpl": "68a9b852cdf661cc5a0626c9", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // Death Shadow lightweight armored mask (White)
+          "Tpl": "68a9b873a4b28d56c80a1818", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM up armored ballistic mask (Black)
+          "Tpl": "657089638db3adca1009f4ca", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Smile)
+          "Tpl": "67a4b71ad3228756b6088ee2", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Stop Me)
+          "Tpl": "67a5c5b6dfdf568c9009af66", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Scars)
+          "Tpl": "67a5c5df782ce4655104db14", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Target)
+          "Tpl": "67a5c5f37f52620c5b05b4d6", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Skull)
+          "Tpl": "67a5c6068fcd9fb73f0752cf", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Demon)
+          "Tpl": "67a5c61c7f52620c5b05b4d8", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (El Día de Muertos)
+          "Tpl": "67a5c657782ce4655104db16", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Ping)
+          "Tpl": "688b3bfa1ed594eccd0c45ee", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Crash Tested)
+          "Tpl": "68a9a1223e1ee5a70504c126", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Demonic Face)
+          "Tpl": "68a9a15d73d52d47830759c9", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Loui Peeton)
+          "Tpl": "68d54d0525ac8590a8075ac3", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Toxic)
+          "Tpl": "68a9a0b01696fb8c1e0ee9cc", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Atomic Defense CQCM ballistic mask (Blasted Ice)
+          "Tpl": "6936ff8734029a096c06f95a", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // DevTac Ronin ballistic helmet
+          "Tpl": "66bdc28a0b603c26902b2011", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // DevTac Ronin Respirator
+          "Tpl": "5b4329f05acfc47a86086aa1", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 30 } ] // GP
+        },
+        {
+          // DevTac Ronin Respirator (Beast)
+          "Tpl": "68a9a85c3e1ee5a70504c12e", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 30 } ] // GP
+        },
+        {
+          // DevTac Ronin Respirator (Eternal Green)
+          "Tpl": "68a9a92b838d65bcb3050176", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 30 } ] // GP
+        },
+
+        // HELMETS
+        {
+          // Galvion Caiman Hybrid helmet (Grey)
+          "Tpl": "5f60b34a41e30a4ab12a6947", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // Galvion Caiman Hybrid helmet (MultiCam Alpine)
+          "Tpl": "693be003582cc8870b090b41", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // Galvion Caiman Hybrid helmet (MultiCam)
+          "Tpl": "68a9b3ca0a9c4f9398032c46", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // Galvion Caiman Hybrid helmet (Mutualist)
+          "Tpl": "68a9b5a5863d2a71fa0494a6", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // HighCom Striker ULACH IIIA helmet (Desert Tan)
+          "Tpl": "5b40e2bc5acfc40016388216", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // HighCom Striker ULACH IIIA helmet (Black)
+          "Tpl": "5b40e1525acfc4771e1c6611", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // HighCom Striker ULACH IIIA helmet (Coyote Stripes)
+          "Tpl": "68bee2e876e02b9e340ef113", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // HighCom Striker ULACH IIIA helmet (Green Stripes)
+          "Tpl": "68bee2d9af253218c00ebbb4", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // HighCom Striker ULACH IIIA helmet (Mesh Spray)
+          "Tpl": "68bee2e0ede5c8489f08e1b5", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // HighCom Striker ULACH IIIA helmet (Sand)
+          "Tpl": "68bee2ccd6da72c13f03db95", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // HighCom Striker ULACH IIIA helmet (Winter Mesh Spray)
+          "Tpl": "693be8f650fafa102607aed4", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // HighCom Striker ACHHC IIIA helmet (Black)
+          "Tpl": "5b40e3f35acfc40016388218", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // // HighCom Striker ACHHC IIIA helmet (Olive Drab)
+          "Tpl": "5b40e4035acfc47a87740943", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 10 } ] // GP
+        },
+        {
+          // MTEK FLUX Ballistic helmet (MultiCam Alpine)
+          "Tpl": "675956062f6ddfe8ff0e2806", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // MTEK FLUX Ballistic helmet (Olive Drab)
+          "Tpl": "6759655674aa5e0825040d62", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // MTEK STRIKE Ballistic helmet (Coyote)
+          "Tpl": "67597ceea35600b4c10cea86", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // MTEK STRIKE Ballistic helmet (Coyote/MultiCam Arid)
+          "Tpl": "67597d241d5a44f2f605df06", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Diamond Age Bastion helmet (Black)
+          "Tpl": "5ea17ca01412a1425304d1c0", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Diamond Age NeoSteel High Cut helmet (Aces)
+          "Tpl": "68a9beecbba00932ed0bc256", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Diamond Age NeoSteel High Cut helmet (Black)
+          "Tpl": "65709d2d21b9f815e208ff95", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Diamond Age NeoSteel High Cut helmet (Orange Stains)
+          "Tpl": "68a9be93f260f4e1c2038686", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Team Wendy EXFIL Ballistic Helmet (Black)
+          "Tpl": "5e00c1ad86f774747333222c", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Team Wendy EXFIL Ballistic Helmet (Coyote Brown)
+          "Tpl": "5e01ef6886f77445f643baa4", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Ballistic Armor Co. Bastion helmet (Armor Black)
+          "Tpl": "66b5f65ca7f72d197e70bcd6", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Ballistic Armor Co. Bastion helmet (MultiCam)
+          "Tpl": "66b5f666cad6f002ab7214c2", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Ballistic Armor Co. Bastion helmet (OD Green)
+          "Tpl": "66b5f661af44ca0014063c05", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Crye Precision AirFrame helmet (Tan)
+          "Tpl": "5c17a7ed2e2216152142459c", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Ops-Core FAST MT Super High Cut helmet (Black)
+          "Tpl": "5a154d5cfcdbcb001a3b00da", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Ops-Core FAST MT Super High Cut helmet (Urban Tan)
+          "Tpl": "5ac8d6885acfc400180ae7b0", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // MSA Gallet TC 800 High Cut combat helmet (Black)
+          "Tpl": "5e4bfc1586f774264f7582d3", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // MSA ACH TC-2001 MICH Series helmet (Olive Drab)
+          "Tpl": "5d5e7d28a4b936645d161203", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // MSA ACH TC-2002 MICH Series helmet (Olive Drab)
+          "Tpl": "5d5e9c74a4b9364855191c40", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // ZSh-1-2M helmet (Black cover)
+          "Tpl": "5aa7e4a4e5b5b000137b76f2", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // ZSh-1-2M helmet (Olive Drab)
+          "Tpl": "5aa7e454e5b5b0214e506fa2", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Maska-1SCh bulletproof helmet (Christmas Edition)
+          "Tpl": "6759af0f9c8a538dd70bfae6", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Maska-1SCh bulletproof helmet (Killa Edition)
+          "Tpl": "5c0e874186f7745dc7616606", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Maska-1SCh bulletproof helmet (Olive Drab)
+          "Tpl": "5c091a4e0db834001d5addc8", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // BNTI LShZ-2DTM helmet (Black)
+          "Tpl": "5d6d3716a4b9361bc8618872", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+        {
+          // Vulkan-5 LShZ-5 bulletproof helmet (Black)
+          "Tpl": "5ca20ee186f774799474abc2", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Vulkan-5 LShZ-5 bulletproof helmet (Camouflage)
+          "Tpl": "68a987a1609a5cb2120ebd2f", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Vulkan-5 LShZ-5 bulletproof helmet (Eight-ball)
+          "Tpl": "68a986ca5c0073fa2d0d8cb8", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Vulkan-5 LShZ-5 bulletproof helmet (Flame)
+          "Tpl": "68a98762609a5cb2120ebd26", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Altyn bulletproof helmet (Olive Drab)
+          "Tpl": "5aa7e276e5b5b000171d0647", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // Rys-T bulletproof helmet (Black)
+          "Tpl": "5f60c74e3b85f6263c145586", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 20 } ] // GP
+        },
+        {
+          // // Champion's helmet
+          "Tpl": "68bee28f79c8186398098e6f", "LoyaltyLevel": 1,
+          "BarterItems": [ { "Tpl": "5d235b4d86f7742e017bc88a", "Count": 15 } ] // GP
+        },
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1750 @@
+{
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  // MASTER TOGGLE - Set to true to enable this config.
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  "EnableCraftingConfig": true,
+
+  // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  // CLEAR AREAS
+  // List of hideout areas whose vanilla recipes will be wiped before injection.
+  // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  "ClearAreas": [
+    "Workbench",
+    "IntelligenceCenter",
+    "MedStation",
+    "WaterCloset",
+    "Kitchen",
+    "Heating",
+    "BoozeGenerator",
+  ],
+
+  // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  // RECIPES
+  // Crafting recipes grouped by hideout area.
+  // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  "Recipes": {
+
+    // WORKBENCH RECIPES
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    "Workbench": [
+
+      // 1x Pack of screws <= 1x Pack of nails
+      {
+        "EndProduct": "59e35ef086f7741777737012", // Pack of screws
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "590c31c586f774245e3141b2", "Count": 1 }, // Pack of nails
+        ]
+      },
+
+      // 1x Pack of nails <= 1x Pack of screws
+      {
+        "EndProduct": "590c31c586f774245e3141b2", // Pack of nails
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "59e35ef086f7741777737012", "Count": 1 }, // Pack of screws
+        ]
+      },
+
+      // 1x Bolts <= 1x Screws
+      {
+        "EndProduct": "57347c5b245977448d35f6e1", // Bolts
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "57347c77245977448d35f6e2", "Count": 1 }, // Screws
+        ]
+      },
+
+      // 1x Screws <= 1x Bolts
+      {
+        "EndProduct": "57347c77245977448d35f6e2", // Screws
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "57347c5b245977448d35f6e1", "Count": 1 }, // Bolts
+        ]
+      },
+
+      // 2x Bundle of wires <= 1x Power cord
+      {
+        "EndProduct": "5c06779c86f77426e00dd782", // Bundle of wires
+        "Count": 2,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "59e36c6f86f774176c10a2a7", "Count": 1 }, // Power cord
+        ]
+      },
+
+      // 1x Power cord <= 2x Bundle of wires
+      {
+        "EndProduct": "59e36c6f86f774176c10a2a7", // Power cord
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "5c06779c86f77426e00dd782", "Count": 2 }, // Bundle of wires
+        ]
+      },
+
+      // 1x Energy-saving lamp <= 1x Ultraviolet lamp
+      {
+        "EndProduct": "590a3cd386f77436f20848cb", // Energy-saving lamp
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "590a3d9c86f774385926e510", "Count": 1 }, // Ultraviolet lamp
+        ]
+      },
+
+      // 2x WD-40 (100ml) <= 1x WD-40 (400ml)
+      {
+        "EndProduct": "590c5bbd86f774785762df04", // WD-40 (100ml)
+        "Count": 2,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "590c5c9f86f77477c91c36e7", "Count": 1 }, // WD-40 (400ml)
+        ]
+      },
+
+      // 1x WD-40 (400ml) <= 2x WD-40 (100ml)
+      {
+        "EndProduct": "590c5c9f86f77477c91c36e7", // WD-40 (400ml)
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "590c5bbd86f774785762df04", "Count": 2 }, // WD-40 (100ml)
+        ]
+      },
+
+      {
+        "EndProduct": "61bf7b6302b3924be92fa8c3", // Metal spare parts
+        "Count": 4,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "59fafb5d86f774067a6f2084", "Count": 1 }, // Propane tank
+        ]
+      },
+
+      // 1x Corrugated hose <= 1x Silicon tube
+      {
+        "EndProduct": "59e35cbb86f7741778269d83", // Corrugated hose
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Workbench", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "62a0a0bb621468534a797ad5", "Count": 1 }, // Set of files Master
+          { "Type": "Item", "TemplateId": "5d1b39a386f774252339976f", "Count": 1 }, // Silicon tube
+        ]
+      },
+
+      // 1x Silicon tube <= 1x Corrugated hose
+      {
+        "EndProduct": "5d1b39a386f774252339976f", // Silicon tube
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Workbench", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "62a0a0bb621468534a797ad5", "Count": 1 }, // Set of files Master
+          { "Type": "Item", "TemplateId": "59e35cbb86f7741778269d83", "Count": 1 }, // Corrugated hose
+        ]
+      },
+
+      // 1x Shustrilo <= 1x Xenomorph
+      {
+        "EndProduct": "590c35a486f774273531c822", // Shustrilo
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Workbench", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "62a0a0bb621468534a797ad5", "Count": 1 }, // Set of files Master
+          { "Type": "Item", "TemplateId": "590c346786f77423e50ed342", "Count": 1 }, // Xenomorph
+        ]
+      },
+
+      // 1x Xenomorph <= 1x Shustrilo
+      {
+        "EndProduct": "590c346786f77423e50ed342", // Xenomorph
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Workbench", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "62a0a0bb621468534a797ad5", "Count": 1 }, // Set of files Master
+          { "Type": "Item", "TemplateId": "590c35a486f774273531c822", "Count": 1 }, // Shustrilo
+        ]
+      },
+
+      // 1x Power cord + 2x CPU Fan <= 1x Power supply unit
+      {
+        "EndProduct": "57347c2e24597744902c94a1", // Power supply unit
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Workbench", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Item", "TemplateId": "59e36c6f86f774176c10a2a7", "Count": 1 }, // Power cord
+          { "Type": "Item", "TemplateId": "5734779624597737e04bf329", "Count": 2 }, // CPU Fan
+        ]
+      },
+
+      // 4x Car battery (1x Toolset, 1x Electric drill) <= 1x Military battery
+      {
+        "EndProduct": "5d03794386f77420415576f5", // Military battery
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Workbench", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "59e35de086f7741778269d84", "Count": 1 }, // Electric drill
+          { "Type": "Item", "TemplateId": "5733279d245977289b77ec24", "Count": 4 }, // Car battery
+        ]
+      },
+
+      // 1x Military battery => 4x Car battery
+      {
+        "EndProduct": "5733279d245977289b77ec24", // Car battery
+        "Count": 4,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Workbench", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "59e35de086f7741778269d84", "Count": 1 }, // Electric drill
+          { "Type": "Item", "TemplateId": "5d03794386f77420415576f5", "Count": 1 }, // Military battery
+        ]
+      },
+
+      // 1x Electric motor <= 2x Capacitors + 2x Bundle of wires + 1x Electronic components + 1x Magnet
+      {
+        "EndProduct": "5d1b2fa286f77425227d1674", // Electric motor
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Workbench", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "59e35de086f7741778269d84", "Count": 1 }, // Electric drill
+          { "Type": "Item", "TemplateId": "5c06782b86f77426df5407d2", "Count": 2 }, // Capacitors
+          { "Type": "Item", "TemplateId": "5c06779c86f77426e00dd782", "Count": 2 }, // Bundle of wires
+          { "Type": "Item", "TemplateId": "6389c70ca33d8c4cdf4932c6", "Count": 1 }, // Electronic components
+          { "Type": "Item", "TemplateId": "590a391c86f774385a33c404", "Count": 1 }, // Magnet
+        ]
+      }
+    ],
+
+    // INTELLIGENCE CENTER RECIPES
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    "IntelligenceCenter": [
+
+      // 1x D Size Battery <= 2x AA Battery
+      {
+        "EndProduct": "5672cb304bdc2dc2088b456a", // D Size Battery
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "5672cb124bdc2d1a0f8b4568", "Count": 2 }, // AA Battery
+        ]
+      },
+
+      // 2x D Size Battery <= 1x Portable Powerbank
+      {
+        "EndProduct": "5672cb304bdc2dc2088b456a", // D Size Battery
+        "Count": 2,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "5af0561e86f7745f5f3ad6ac", "Count": 1 }, // Portable Powerbank
+        ]
+      },
+
+      // 2x D Size Battery <= 1x Rechargeable battery
+      {
+        "EndProduct": "5672cb304bdc2dc2088b456a", // D Size Battery
+        "Count": 2,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "590a358486f77429692b2790", "Count": 1 }, // Rechargeable battery
+        ]
+      },
+
+      // 4x D Size Battery <= 1x GreenBat lithium battery
+      {
+        "EndProduct": "5672cb304bdc2dc2088b456a", // D Size Battery
+        "Count": 4,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "5e2aedd986f7746d404f3aa4", "Count": 1 }, // GreenBat lithium battery
+        ]
+      },
+
+      // 8x D Size Battery <= 1x Cyclon rechargeable battery
+      {
+        "EndProduct": "5672cb304bdc2dc2088b456a", // D Size Battery
+        "Count": 8,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "5e2aee0a86f774755a234b62", "Count": 1 }, // Cyclon rechargeable battery
+        ]
+      },
+
+      {
+        "EndProduct": "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "59e366c186f7741778269d85", "Count": 2 }, // Plexiglass
+          { "Type": "Item", "TemplateId": "61bf7b6302b3924be92fa8c3", "Count": 2 }, // Metal spare parts
+          { "Type": "Item", "TemplateId": "59e35ef086f7741777737012", "Count": 2 }, // Pack of screws
+        ]
+      },
+      {
+        "EndProduct": "626bb8532c923541184624b4", // SwampFox Trihawk Prism Scope 3x30
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "59e366c186f7741778269d85", "Count": 2 }, // Plexiglass
+          { "Type": "Item", "TemplateId": "61bf7b6302b3924be92fa8c3", "Count": 2 }, // Metal spare parts
+          { "Type": "Item", "TemplateId": "59e35ef086f7741777737012", "Count": 2 }, // Pack of screws
+        ]
+      },
+      {
+        "EndProduct": "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "59e366c186f7741778269d85", "Count": 2 }, // Plexiglass
+          { "Type": "Item", "TemplateId": "61bf7b6302b3924be92fa8c3", "Count": 2 }, // Metal spare parts
+          { "Type": "Item", "TemplateId": "59e35ef086f7741777737012", "Count": 2 }, // Pack of screws
+        ]
+      },
+      {
+        "EndProduct": "5c05293e0db83400232fff80", // Trijicon ACOG TA01NSN 4x32 scope (Black)
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "59e366c186f7741778269d85", "Count": 2 }, // Plexiglass
+          { "Type": "Item", "TemplateId": "61bf7b6302b3924be92fa8c3", "Count": 2 }, // Metal spare parts
+          { "Type": "Item", "TemplateId": "59e35ef086f7741777737012", "Count": 2 }, // Pack of screws
+        ]
+      },
+      {
+        "EndProduct": "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Item", "TemplateId": "59e366c186f7741778269d85", "Count": 2 }, // Plexiglass
+          { "Type": "Item", "TemplateId": "61bf7b6302b3924be92fa8c3", "Count": 2 }, // Metal spare parts
+          { "Type": "Item", "TemplateId": "59e35ef086f7741777737012", "Count": 2 }, // Pack of screws
+          { "Type": "Item", "TemplateId": "5672cb304bdc2dc2088b456a", "Count": 2 }, // D Size battery
+        ]
+      },
+
+      // 1x Portable defibrillator <= 8x D Size Battery + 2x Electronic components + 2x Capacitors + 1x Virtex
+      {
+        "EndProduct": "5c052e6986f7746b207bc3c9", // Portable defibrillator
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Tool", "TemplateId": "6389c92d52123d5dd17f8876", "Count": 1 }, // Advanced Electronic Materials textbook
+          { "Type": "Item", "TemplateId": "5672cb304bdc2dc2088b456a", "Count": 8 }, // D Size Battery
+          { "Type": "Item", "TemplateId": "5c06782b86f77426df5407d2", "Count": 2 }, // Capacitors
+          { "Type": "Item", "TemplateId": "6389c70ca33d8c4cdf4932c6", "Count": 2 }, // Electronic components
+          { "Type": "Item", "TemplateId": "5c05308086f7746b2101e90b", "Count": 1 }, // Virtex programmable processor
+        ]
+      },
+
+      // 1x Portable defibrillator <= 2x Electronic components + 2x Capacitors + 1x VPX
+      {
+        "EndProduct": "5c052e6986f7746b207bc3c9", // Portable defibrillator
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Tool", "TemplateId": "6389c92d52123d5dd17f8876", "Count": 1 }, // Advanced Electronic Materials textbook
+          { "Type": "Item", "TemplateId": "5672cb304bdc2dc2088b456a", "Count": 8 }, // D Size Battery
+          { "Type": "Item", "TemplateId": "5c06782b86f77426df5407d2", "Count": 2 }, // Capacitors
+          { "Type": "Item", "TemplateId": "6389c70ca33d8c4cdf4932c6", "Count": 2 }, // Electronic components
+          { "Type": "Item", "TemplateId": "5c05300686f7746dce784e5d", "Count": 1 }, // VPX
+        ]
+      },
+
+      // 1x Portable defibrillator <= 2x Electronic components + 2x Capacitors + 1x Military COFDM Wireless Signal Transmitter
+      {
+        "EndProduct": "5c052e6986f7746b207bc3c9", // Portable defibrillator
+        "Count": 1,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Tool", "TemplateId": "6389c92d52123d5dd17f8876", "Count": 1 }, // Advanced Electronic Materials textbook
+          { "Type": "Item", "TemplateId": "5672cb304bdc2dc2088b456a", "Count": 8 }, // D Size Battery
+          { "Type": "Item", "TemplateId": "5c06782b86f77426df5407d2", "Count": 2 }, // Capacitors
+          { "Type": "Item", "TemplateId": "6389c70ca33d8c4cdf4932c6", "Count": 2 }, // Electronic components
+          { "Type": "Item", "TemplateId": "5c052f6886f7746b1e3db148", "Count": 1 }, // Military COFDM Wireless Signal Transmitter
+        ]
+      },
+
+      // 1x L3Harris GPNVG-18 night vision goggles <= 2x Electronic components + 2x Capacitors + 1x VPX
+      {
+        "EndProduct": "5c0558060db834001b735271", // L3Harris GPNVG-18 night vision goggles
+        "Count": 8,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Tool", "TemplateId": "6389c92d52123d5dd17f8876", "Count": 1 }, // Advanced Electronic Materials textbook
+          { "Type": "Tool", "TemplateId": "5d1b2ffd86f77425243e8d17", "Count": 99 }, // NIXXOR lens
+        ]
+      },
+
+      // 1x T-7 Thermal Goggles with a Night Vision mount <= 2x Electronic components + 2x Capacitors + 1x VPX
+      {
+        "EndProduct": "5c110624d174af029e69734c", // T-7 Thermal Goggles with a Night Vision mount
+        "Count": 8,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Tool", "TemplateId": "6389c92d52123d5dd17f8876", "Count": 1 }, // Advanced Electronic Materials textbook
+          { "Type": "Tool", "TemplateId": "5d1b2ffd86f77425243e8d17", "Count": 99 }, // NIXXOR lens
+        ]
+      },
+
+      // 1x Trijicon REAP-IR thermal scope <= 2x Electronic components + 2x Capacitors + 1x VPX
+      {
+        "EndProduct": "5a1eaa87fcdbcb001865f75e", // Trijicon REAP-IR thermal scope
+        "Count": 8,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Tool", "TemplateId": "6389c92d52123d5dd17f8876", "Count": 1 }, // Advanced Electronic Materials textbook
+          { "Type": "Tool", "TemplateId": "5d1b2ffd86f77425243e8d17", "Count": 99 }, // NIXXOR lens
+        ]
+      },
+
+      // 1x Armasight Vulcan MG 3.5x Bravo night vision scope <=
+      {
+        "EndProduct": "5b3b6e495acfc4330140bd88", // Armasight Vulcan MG 3.5x Bravo night vision scope
+        "Count": 8,
+        "ProductionTime": 10,
+        "NeedFuelForAllProductionTime": true,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "IntelligenceCenter", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "590c2e1186f77425357b6124", "Count": 1 }, // Toolset
+          { "Type": "Tool", "TemplateId": "5af04b6486f774195a3ebb49", "Count": 1 }, // Pliers Elite
+          { "Type": "Tool", "TemplateId": "6389c92d52123d5dd17f8876", "Count": 1 }, // Advanced Electronic Materials textbook
+          { "Type": "Tool", "TemplateId": "5d1b2ffd86f77425243e8d17", "Count": 99 }, // NIXXOR lens
+        ]
+      }
+    ],
+
+    // MEDSTATION RECIPES
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    "MedStation": [
+
+      // 1x AI-2 <= 1x Pile Of Meds
+      {
+        "EndProduct": "5755356824597772cb798962", // AI-2
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "5d1b3a5d86f774252167ba22", "Count": 1 }, // Pile Of Meds
+        ]
+      },
+
+      // 1x CAR <= 2x Pile Of Meds
+      {
+        "EndProduct": "590c661e86f7741e566b646a", // CAR
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "5d1b3a5d86f774252167ba22", "Count": 2 }, // Pile Of Meds
+        ]
+      },
+
+      // 1x Salewa <= 2x Pile Of Meds + 1x Medical Bloodset
+      {
+        "EndProduct": "544fb45d4bdc2dee738b4568", // Salewa
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "5d1b3a5d86f774252167ba22", "Count": 2 }, // Pile Of Meds
+          { "Type": "Item", "TemplateId": "5b4335ba86f7744d2837a264", "Count": 1 }, // Medical Bloodset
+        ]
+      },
+
+      // 1x IFAK <= 1x Pile Of Meds + 1x Medical Bloodset + 1x Bottle of saline solution
+      {
+        "EndProduct": "590c678286f77426c9660122", // IFAK
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "5d1b3a5d86f774252167ba22", "Count": 1 }, // Pile Of Meds
+          { "Type": "Item", "TemplateId": "5d1b3f2d86f774253763b735", "Count": 1 }, // Medical Bloodset
+          { "Type": "Item", "TemplateId": "59e3606886f77417674759a5", "Count": 1 }, // Bottle of saline solution
+        ]
+      },
+
+      // 1x AFAK <= 2x Pile Of Meds + 1x Disposable Syringe + 1x Medical Bloodset + 1x Bottle of hydrogen peroxide
+      {
+        "EndProduct": "60098ad7c2240c0fe85c570a", // AFAK
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "MedStation", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "5d1b3a5d86f774252167ba22", "Count": 2 }, // Pile Of Meds
+          { "Type": "Item", "TemplateId": "5d1b3f2d86f774253763b735", "Count": 1 }, // Medical Bloodset
+          { "Type": "Item", "TemplateId": "59e3606886f77417674759a5", "Count": 1 }, // Bottle of saline solution
+          { "Type": "Item", "TemplateId": "59e361e886f774176c10a2a5", "Count": 1 }, // Bottle of hydrogen peroxide
+        ]
+      },
+
+      // 1x Grizzly <= 1x Pile Of Meds + 1x Medical Bloodset + 1x Bottle of saline solution + 1x Bottle of hydrogen peroxide
+      {
+        "EndProduct": "590c657e86f77412b013051d", // Grizzly
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "MedStation", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "5d1b3a5d86f774252167ba22", "Count": 1 }, // Pile Of Meds
+          { "Type": "Item", "TemplateId": "5d1b3f2d86f774253763b735", "Count": 1 }, // Medical Bloodset
+          { "Type": "Item", "TemplateId": "59e3606886f77417674759a5", "Count": 1 }, // Bottle of saline solution
+          { "Type": "Item", "TemplateId": "59e361e886f774176c10a2a5", "Count": 1 }, // Bottle of hydrogen peroxide
+        ]
+      },
+
+      // 1x CMS <= 3x Medical Tools + 1x Bottle of hydrogen peroxide + 1x Bottle of saline solution
+      {
+        "EndProduct": "5d02778e86f774203e7dedbe", // CMS
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "619cc01e0a7c3a1a2731940c", "Count": 3 }, // Medical Tools
+          { "Type": "Item", "TemplateId": "59e361e886f774176c10a2a5", "Count": 1 }, // Bottle of hydrogen peroxide
+          { "Type": "Item", "TemplateId": "59e3606886f77417674759a5", "Count": 1 }, // Bottle of saline solution
+        ]
+      },
+
+      // 1x Surv12 <= 1x CMS + 3x Medical Tools + 1x Bottle of hydrogen peroxide + 1x Bottle of saline solution
+      {
+        "EndProduct": "5d02797c86f774203f38e30a", // Surv12
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "MedStation", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "5d02778e86f774203e7dedbe", "Count": 1 }, // CMS
+          { "Type": "Item", "TemplateId": "619cc01e0a7c3a1a2731940c", "Count": 1 }, // Medical Tools
+          { "Type": "Item", "TemplateId": "59e361e886f774176c10a2a5", "Count": 2 }, // Bottle of hydrogen peroxide
+          { "Type": "Item", "TemplateId": "59e3606886f77417674759a5", "Count": 2 }, // Bottle of saline solution
+        ]
+      },
+
+
+      // 1x eTG-c <= 1x Bottle of OLOLO Multivitamins + 1x Disposable syringe
+      {
+        "EndProduct": "5c0e534186f7747fa1419867", // eTG-c
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "62a0a043cf4a99369e2624a5", "Count": 1 }, // Bottle of OLOLO Multivitamins
+          { "Type": "Item", "TemplateId": "5d1b3f2d86f774253763b735", "Count": 1 }, // Disposable syringe
+        ]
+      },
+
+      // 1x Perfotoran <= 1x Bottle of OLOLO Multivitamins + 1x Disposable syringe
+      {
+        "EndProduct": "637b6251104668754b72f8f9", // Perfotoran
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "62a0a043cf4a99369e2624a5", "Count": 1 }, // Bottle of OLOLO Multivitamins
+          { "Type": "Item", "TemplateId": "5d1b3f2d86f774253763b735", "Count": 1 }, // Disposable syringe
+        ]
+      },
+
+      // 1x Obdolbos <= 1x Bottle of OLOLO Multivitamins + 1x Disposable syringe
+      {
+        "EndProduct": "5ed5166ad380ab312177c100", // Obdolbos
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d1b31ce86f7742523398394", "Count": 1 }, // Round pliers
+          { "Type": "Item", "TemplateId": "62a0a043cf4a99369e2624a5", "Count": 1 }, // Bottle of OLOLO Multivitamins
+          { "Type": "Item", "TemplateId": "5d1b3f2d86f774253763b735", "Count": 1 }, // Disposable syringe
+        ]
+      },
+    ],
+
+    // WATER CLOSET RECIPES
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    "WaterCloset": [
+
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      // VEST DECRAFT RECIPES
+      // Input: vest → Output: fabric components
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+      // DIY IDEA chest rig — 20,000₽ → 2x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 2, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5fd4c4fa16cac650092f6771", "Count": 1 }  // DIY IDEA chest rig
+        ] },
+
+      // SOE Micro Rig (MultiCam) — 20,000₽ → 2x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 2, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5d5d8ca986f7742798716522", "Count": 1 }  // SOE Micro Rig (MultiCam)
+        ] },
+
+      // Spiritus Systems Bank Robber chest rig (MultiCam Alpine) — 20,000₽ → 2x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 2, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "674589d98dd67746010329e6", "Count": 1 }  // Spiritus Systems Bank Robber chest rig (MultiCam Alpine)
+        ] },
+
+      // Spiritus Systems Bank Robber chest rig (MultiCam Black) — 20,000₽ → 2x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 2, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5e4abc1f86f774069619fbaa", "Count": 1 }  // Spiritus Systems Bank Robber chest rig (MultiCam Black)
+        ] },
+
+      // CSA chest rig (Black) — 30,000₽ → 1x Cordura polyamide fabric
+      { "EndProduct": "5e2af41e86f774755a234b67", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "6034d0230ca681766b6a0fb5", "Count": 1 }  // CSA chest rig (Black)
+        ] },
+
+      // Type 56 Chicom chest harness — 30,000₽ → 3x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "64be7110bf597ba84a0a41ea", "Count": 1 }  // Type 56 Chicom chest harness
+        ] },
+
+      // WARTECH TV-109 + TV-106 chest rig (A-TACS FG) — 30,000₽ → 3x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "59e7643b86f7742cbf2c109a", "Count": 1 }  // WARTECH TV-109 + TV-106 chest rig (A-TACS FG)
+        ] },
+
+      // UMTBS 6Sh112 Scout-Sniper chest rig (EMR) — 40,000₽ → 2x Aramid fiber fabric
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 2, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5929a2a086f7744f4b234d43", "Count": 1 }  // UMTBS 6Sh112 Scout-Sniper chest rig (EMR)
+        ] },
+
+      // Splav Tarzan M22 chest rig (Smog) — 50,000₽ → 2x Cordura polyamide fabric
+      { "EndProduct": "5e2af41e86f774755a234b67", "Count": 2, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5e4abfed86f77406a2713cf7", "Count": 1 }  // Splav Tarzan M22 chest rig (Smog)
+        ] },
+
+      // BlackHawk! Commando chest harness (Black) — 60,000₽ → 3x Aramid fiber fabric
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5c0e9f2c86f77432297fe0a3", "Count": 1 }  // BlackHawk! Commando chest harness (Black)
+        ] },
+
+      // BlackHawk! Commando chest harness (Desert Tan) — 60,000₽ → 6x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 6, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5b44c8ea86f7742d1627baf1", "Count": 1 }  // BlackHawk! Commando chest harness (Desert Tan)
+        ] },
+
+      // Direct Action Thunderbolt compact chest rig (Shadow Grey) — 60,000₽ → 6x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 6, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5f5f41f56760b4138443b352", "Count": 1 }  // Direct Action Thunderbolt compact chest rig (Shadow Grey)
+        ] },
+
+      // Dynaforce Triton M43-A chest harness (Black) — 60,000₽ → 3x Cordura polyamide fabric
+      { "EndProduct": "5e2af41e86f774755a234b67", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5ca20abf86f77418567a43f2", "Count": 1 }  // Dynaforce Triton M43-A chest harness (Black)
+        ] },
+
+      // Gear Craft GC-BSS-MK1 chest rig (A-TACS FG) — 60,000₽ → 3x Aramid fiber fabric
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5fd4c60f875c30179f5d04c2", "Count": 1 }  // Gear Craft GC-BSS-MK1 chest rig (A-TACS FG)
+        ] },
+
+      // Haley Strategic D3CRX Chest Harness (Ranger Green) — 60,000₽ → 6x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 6, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5d5d85c586f774279a21cbdb", "Count": 1 }  // Haley Strategic D3CRX Chest Harness (Ranger Green)
+        ] },
+
+      // Umka M33-SET1 hunter vest (Olive Drab) — 60,000₽ → 6x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 6, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "6034cf5fffd42c541047f72e", "Count": 1 }  // Umka M33-SET1 hunter vest (Olive Drab)
+        ] },
+
+      // LBT-1961A Load Bearing Chest Rig (AOR1) — 70,000₽ → 3x Cordura polyamide fabric
+      { "EndProduct": "5e2af41e86f774755a234b67", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "68bee2b431902bb4d90c3a2a", "Count": 1 }  // LBT-1961A Load Bearing Chest Rig (AOR1)
+        ] },
+
+      // LBT-1961A Load Bearing Chest Rig (Goons Edition) — 70,000₽ → 3x Aramid fiber fabric
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "628baf0b967de16aab5a4f36", "Count": 1 }  // LBT-1961A Load Bearing Chest Rig (Goons Edition)
+        ] },
+
+      // LBT-1961A Load Bearing Chest Rig (MAS Grey) — 70,000₽ → 7x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 7, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5e9db13186f7742f845ee9d3", "Count": 1 }  // LBT-1961A Load Bearing Chest Rig (MAS Grey)
+        ] },
+
+      // Stich Profi Chest Rig MK2 (Assault, A-TACS FG) — 70,000₽ → 7x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 7, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "60a621c49c197e4e8c4455e6", "Count": 1 }  // Stich Profi Chest Rig MK2 (Assault, A-TACS FG)
+        ] },
+
+      // Stich Profi Chest Rig MK2 (Recon, A-TACS FG) — 70,000₽ → 3x Cordura polyamide fabric
+      { "EndProduct": "5e2af41e86f774755a234b67", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "60a6220e953894617404b00a", "Count": 1 }  // Stich Profi Chest Rig MK2 (Recon, A-TACS FG)
+        ] },
+
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      // BACKPACK DECRAFT RECIPES
+      // Input: backpack → Output: fabric components
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+      // Mystery Ranch NICE COMM 3 BVS frame — 50,000₽ → 5x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 5, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "628bc7fb408e2b2e9c0801b1", "Count": 1 }, // Fleece fabric
+        ] },
+
+      // Flyye MBSS backpack (UCP) — 60,000₽ → 3x Aramid fiber fabric
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "544a5cde4bdc2d39388b456b", "Count": 1 }  // Flyye MBSS backpack (UCP)
+        ] },
+
+      // Vertx Ready Pack backpack (Red) — 60,000₽ → 6x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 6, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "66b5f247af44ca0014063c02", "Count": 1 }  // Vertx Ready Pack backpack (Red)
+        ] },
+
+      // Sanitar's bag — 60,000₽ → 3x Cordura polyamide fabric
+      { "EndProduct": "5e2af41e86f774755a234b67", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5e997f0b86f7741ac73993e2", "Count": 1 }  // Sanitar's bag
+        ] },
+
+      // LBT-2670 Slim Field Med Pack (Black) — 60,000₽ → 6x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 6, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5e4abc6786f77406812bd572", "Count": 1 }  // LBT-2670 Slim Field Med Pack (Black)
+        ] },
+
+      // Hazard 4 Pillbox backpack (Black) — 70,000₽ → 3x Aramid fiber fabric  ⚠ rounded 60,000₽
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "60a2828e8689911a226117f9", "Count": 1 }  // Hazard 4 Pillbox backpack (Black)
+        ] },
+
+      // LBT-8005A Day Pack (MultiCam Black) — 70,000₽ → 3x Aramid polyamide fabric  ⚠ rounded 60,000₽
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5e9dcf5986f7746c417435b3", "Count": 1 }  // LBT-8005A Day Pack (MultiCam Black)
+        ] },
+
+      // Scav backpack — 70,000₽ → 7x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 7, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "56e335e4d2720b6c058b456d", "Count": 1 }  // Scav backpack
+        ] },
+
+      // WARTECH Berkut BB-102 (A-TACS FG) — 70,000₽ → 7x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 7, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "5ca20d5986f774331e7c9602", "Count": 1 }  // WARTECH Berkut BB-102 (A-TACS FG)
+        ] },
+
+      // Partisan's bag — 70,000₽ → 3x Aramid fiber fabric  ⚠ rounded 60,000₽
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 3, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "66a9f98f3bd5a41b162030f4", "Count": 1 }  // Partisan's bag
+        ] },
+
+      // Hazard 4 Takedown sling (Black) — 80,000₽ → 4x Cordura polyamide fabric
+      { "EndProduct": "5e2af41e86f774755a234b67", "Count": 4, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "6034d103ca006d2dca39b3f0", "Count": 1 }  // Hazard 4 Takedown sling (Black)
+        ] },
+
+      // Hazard 4 Takedown sling (MultiCam) — 80,000₽ → 4x Cordura fiber fabric
+      { "EndProduct": "5e2af41e86f774755a234b67", "Count": 4, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "6038d614d10cbf667352dd44", "Count": 1 }  // Hazard 4 Takedown sling (MultiCam)
+        ] },
+
+      // Direct Action Dragon Egg Mk II (Black) — 80,000₽ → 8x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 8, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "656f198fb27298d6fd005466", "Count": 1 }  // Direct Action Dragon Egg Mk II (Black)
+        ] },
+
+      // Tehinkom RK-PT-25 (EMR) — 80,000₽ → 8x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 8, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "656ddcf0f02d7bcea90bf395", "Count": 1 }  // Tehinkom RK-PT-25 (EMR)
+        ] },
+
+      // Gruppa 99 T20 (MultiCam) — 90,000₽ → 4x Aramid fiber fabric  ⚠ rounded 80,000₽
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 4, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "619cf0335771dd3c390269ae", "Count": 1 }  // Gruppa 99 T20 (MultiCam)
+        ] },
+
+      // Gruppa 99 T20 (Umber Brown) — 90,000₽ → 4x Cordura polyamide fabric  ⚠ rounded 80,000₽
+      { "EndProduct": "5e2af41e86f774755a234b67", "Count": 4, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "618bb76513f5097c8d5aa2d5", "Count": 1 }  // Gruppa 99 T20 (Umber Brown)
+        ] },
+
+      // Hazard 4 Drawbridge (Coyote Tan) — 90,000₽ → 9x Fleece fabric
+      { "EndProduct": "5e2af47786f7746d404f3aaa", "Count": 9, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "60a272cc93ef783291411d8e", "Count": 1 }  // Hazard 4 Drawbridge (Coyote Tan)
+        ] },
+
+      // LBT-1476A 3Day Pack (MultiCam Alpine) — 90,000₽ → 9x Ripstop fabric
+      { "EndProduct": "5e2af4a786f7746d3f3c3400", "Count": 9, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "67458794e21e5d724e066976", "Count": 1 }  // LBT-1476A 3Day Pack (MultiCam Alpine)
+        ] },
+
+      // LBT-1476A 3Day Pack (Woodland) — 90,000₽ → 4x Aramid fiber fabric  ⚠ rounded 80,000₽
+      { "EndProduct": "5e2af4d286f7746d4159f07a", "Count": 4, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "5d40425986f7743185265461", "Count": 1 }, // Nippers
+          { "Type": "Item", "TemplateId": "618cfae774bb2d036a049e7c", "Count": 1 }  // LBT-1476A 3Day Pack (Woodland)
+        ] },
+
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      // VEST CRAFT RECIPES
+      // Input: fabric components → Output: vest
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+      // ANA Tactical Alpha chest rig (A-TACS AU) — 80,000₽ (craft cost: 120,000₽ ~1.50x)
+      { "EndProduct": "68a85ac615a5769d50029cd9", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 3 }  // Cordura polyamide fabric
+        ] },
+
+      // ANA Tactical Alpha chest rig (MultiCam) — 80,000₽ (craft cost: 120,000₽ ~1.50x)
+      { "EndProduct": "67ab3ea96d7ece17bf0096f6", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 3 }  // Aramid fiber fabric
+        ] },
+
+      // ANA Tactical Alpha chest rig (Olive Drab) — 80,000₽ (craft cost: 120,000₽ ~1.50x)
+      { "EndProduct": "592c2d1a86f7746dbe2af32a", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 3 }  // Aramid fiber fabric
+        ] },
+
+      // Azimut SS Zhuk chest harness (Black) — 80,000₽ (craft cost: 120,000₽ ~1.50x)
+      { "EndProduct": "603648ff5a45383c122086ac", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 1 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 3 }  // Aramid fiber fabric
+        ] },
+
+      // Azimut SS Zhuk chest harness (SURPAT) — 80,000₽ (craft cost: 120,000₽ ~1.50x)
+      { "EndProduct": "6040dd4ddcf9592f401632d2", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 3 }  // Cordura polyamide fabric
+        ] },
+
+      // BlackRock chest rig (Gray) — 80,000₽ (craft cost: 120,000₽ ~1.50x)
+      { "EndProduct": "5648a69d4bdc2ded0b8b457b", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 3 }  // Aramid fiber fabric
+        ] },
+
+      // BlackRock chest rig (Khaki) — 80,000₽ (craft cost: 120,000₽ ~1.50x)
+      { "EndProduct": "67ab3f146d7ece17bf0096ff", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 3 }  // Aramid fiber fabric
+        ] },
+
+      // WARTECH MK3 TV-104 chest rig (Moss) — 80,000₽ (craft cost: 120,000₽ ~1.50x)
+      { "EndProduct": "68a986615db8a4a66404ff9a", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 1 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 3 }  // Aramid fiber fabric
+        ] },
+
+      // WARTECH MK3 TV-104 chest rig (MultiCam) — 80,000₽ (craft cost: 120,000₽ ~1.50x)
+      { "EndProduct": "5ab8dab586f77441cd04f2a2", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 3 }  // Cordura polyamide fabric
+        ] },
+
+      // Velocity Systems MPPV Multi-Purpose Patrol Vest (Wolf Grey) — 90,000₽ (craft cost: 130,000₽ ~1.44x)
+      { "EndProduct": "5df8a42886f77412640e2e75", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 1 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 4 }  // Aramid fiber fabric
+        ] },
+
+      // Poyas-A + Poyas-B gear rig — 100,000₽ (craft cost: 150,000₽ ~1.50x)
+      { "EndProduct": "5c0e6a1586f77404597b4965", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 2 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 4 }  // Aramid fiber fabric
+        ] },
+
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      // BACKPACK CRAFT RECIPES
+      // Input: fabric components → Output: backpack
+      // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+      // Mystery Ranch Terraframe (Olive Drab) — 200,000₽ (~2x 100,000₽)
+      { "EndProduct": "674da107c512807d1a0e7436", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 2 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 5 }  // Aramid fiber fabric
+        ] },
+
+      // Oakley Mechanism (Black) — 200,000₽ (~2x 100,000₽)
+      { "EndProduct": "5d5d940f86f7742797262046", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 5 }  // Aramid fiber fabric
+        ] },
+
+      // ANA Tactical Beta 2 (Olive Drab) — 220,000₽ (~2x 110,000₽)
+      { "EndProduct": "5b44c6ae86f7742d1627baea", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 5 }  // Cordura polyamide fabric
+        ] },
+
+      // Camelbak Tri-Zip (Foliage) — 220,000₽ (~2x 110,000₽)
+      { "EndProduct": "545cdae64bdc2d39198b4568", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 5 }  // Aramid fiber fabric
+        ] },
+
+      // Camelbak Tri-Zip (MultiCam) — 220,000₽ (~2x 110,000₽)
+      { "EndProduct": "66b5f22b78bbc0200425f904", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 5 }  // Aramid fiber fabric
+        ] },
+
+      // Eberlestock F5 Switchblade (Dry Earth) — 220,000₽ (~2x 110,000₽)
+      { "EndProduct": "5f5e467b0bc58666c37e7821", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 1 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 5 }  // Aramid fiber fabric
+        ] },
+
+      // Gruppa 99 T30 (Black) — 220,000₽ (~2x 110,000₽)
+      { "EndProduct": "628e1ffc83ec92260c0f437f", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 5 }  // Cordura polyamide fabric
+        ] },
+
+      // Gruppa 99 T30 (MultiCam) — 220,000₽ (~2x 110,000₽)
+      { "EndProduct": "62a1b7fbc30cfa1d366af586", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 5 }  // Aramid fiber fabric
+        ] },
+
+      // Mystery Ranch 2 Day Assault Pack — 220,000₽ (~2x 110,000₽)
+      { "EndProduct": "68947ab5a733b1602007e2fe", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 5 }  // Aramid fiber fabric
+        ] },
+
+      // 3V Gear Paratus 3-Day (Foliage Grey) — 240,000₽ (~2x 120,000₽)
+      { "EndProduct": "5c0e805e86f774683f3dd637", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 1 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 6 }  // Aramid fiber fabric
+        ] },
+
+      // Eberlestock G2 Gunslinger II — 240,000₽ (~2x 120,000₽)
+      { "EndProduct": "6034d2d697633951dc245ea6", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 6 }  // Cordura polyamide fabric
+        ] },
+
+      // Pilgrim tourist backpack — 260,000₽ (~2x 130,000₽)
+      { "EndProduct": "59e763f286f7742ee57895da", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 2 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 1 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 6 }  // Aramid fiber fabric
+        ] },
+
+      // SSO Attack 2 raid backpack (Khaki) — 260,000₽ (~2x 130,000₽)
+      { "EndProduct": "5ab8ebf186f7742d8b372e80", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 2 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 2 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 5 }  // Aramid fiber fabric
+        ] },
+
+      // Tasmanian Tiger Trooper 35 (Khaki) — 260,000₽ (~2x 130,000₽)
+      { "EndProduct": "639346cc1c8f182ad90c8972", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 2 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 5 }  // Aramid fiber fabric
+        ] },
+
+      // Mystery Ranch NICE Frame Load Sling — 260,000₽ (~2x 130,000₽)
+      { "EndProduct": "68947ad3e4bf255d1b0ca75c", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 2 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 1 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 6 }  // Cordura polyamide fabric
+        ] },
+
+      // Mystery Ranch SATL Bridger (Foliage) — 260,000₽ (~2x 130,000₽)
+      { "EndProduct": "656e0436d44a1bb4220303a0", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 2 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 1 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 1 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 6 }  // Aramid fiber fabric
+        ] },
+
+      // Eberlestock F4 Terminator (Tiger) — 300,000₽ (~2x 150,000₽)
+      { "EndProduct": "5f5e46b96bdad616ad46d613", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 2 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 2 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 7 }  // Aramid fiber fabric
+        ] },
+
+      // Tasmanian Tiger Modular Pack 45 Plus — 320,000₽ (~2x 160,000₽)
+      { "EndProduct": "68947a8ce4bf255d1b0ca759", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 1 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 2 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 8 }  // Aramid fiber fabric
+        ] },
+
+      // Mystery Ranch Blackjack 50 (MultiCam) — 340,000₽ (~2x 170,000₽)
+      { "EndProduct": "5c0e774286f77468413cc5b2", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 2 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 2 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 8 }  // Cordura polyamide fabric
+        ] },
+
+      // 5.11 Tactical RUSH 100 (Black) — 360,000₽ (~2x 180,000₽)
+      { "EndProduct": "67458730df3c1da90b0b052b", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 2 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 2 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af4a786f7746d3f3c3400", "Count": 2 }, // Ripstop fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 9 }  // Aramid fiber fabric
+        ] },
+
+      // 6Sh118 raid backpack (EMR) — 400,000₽ (~2x 200,000₽)
+      { "EndProduct": "5df8a4d786f77412672a1e3b", "Count": 1, "ProductionTime": 10, "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "WaterCloset", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "62a0a098de7ac8199358053b", "Count": 1 }, // Awl
+          { "Type": "Tool", "TemplateId": "61bf83814088ec1a363d7097", "Count": 1 }, // Sewing kit
+          { "Type": "Item", "TemplateId": "5e2af29386f7746d4159f077", "Count": 2 }, // KEKTAPE duct tape
+          { "Type": "Item", "TemplateId": "5c12688486f77426843c7d32", "Count": 2 }, // Paracord
+          { "Type": "Item", "TemplateId": "5e2af47786f7746d404f3aaa", "Count": 1 }, // Fleece fabric
+          { "Type": "Item", "TemplateId": "5e2af41e86f774755a234b67", "Count": 1 }, // Cordura polyamide fabric
+          { "Type": "Item", "TemplateId": "5e2af4d286f7746d4159f07a", "Count": 11 } // Aramid fiber fabric
+        ] },
+
+    ],
+
+    // KITCHEN RECIPES
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    "Kitchen": [
+
+      // 1x KVASS <= 1x Water Bottle + 1x Hot Rod
+      {
+        "EndProduct": "5e8f3423fd7471236e6e3b64", // KVASS
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "5448fee04bdc2dbc018b4567", "Count": 1 }, // Water Bottle
+          { "Type": "Item", "TemplateId": "5751496424597720a27126da", "Count": 1 }, // Hot Rod
+        ]
+      },
+
+      // 1x KVASS <= 1x Water Bottle + 1x Max Energy
+      {
+        "EndProduct": "5e8f3423fd7471236e6e3b64", // KVASS
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "5448fee04bdc2dbc018b4567", "Count": 1 }, // Water Bottle
+          { "Type": "Item", "TemplateId": "5751435d24597720a27126d1", "Count": 1 }, // Max Energy
+        ]
+      },
+
+      // 1x KVASS <= 1x Water Bottle + 1x Tar Cola
+      {
+        "EndProduct": "5e8f3423fd7471236e6e3b64", // KVASS
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "5448fee04bdc2dbc018b4567", "Count": 1 }, // Water Bottle
+          { "Type": "Item", "TemplateId": "57514643245977207f2c2d09", "Count": 1 }, // Tar Cola
+        ]
+      },
+
+      // 1x Aquamari <= 1x KVASS + 1x Hot Rod + 1x Ice Green Tea
+      {
+        "EndProduct": "5c0fa877d174af02a012e1cf", // Aquamari
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "5e8f3423fd7471236e6e3b64", "Count": 1 }, // KVASS
+          { "Type": "Item", "TemplateId": "5751496424597720a27126da", "Count": 1 }, // Hot Rod
+          { "Type": "Item", "TemplateId": "575062b524597720a31c09a1", "Count": 1 }, // Ice Green Tea
+        ]
+      },
+
+      // 1x Aquamari <= 1x KVASS + 1x Max Energy + 1x Ice Green Tea
+      {
+        "EndProduct": "5c0fa877d174af02a012e1cf", // Aquamari
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "5e8f3423fd7471236e6e3b64", "Count": 1 }, // KVASS
+          { "Type": "Item", "TemplateId": "5751435d24597720a27126d1", "Count": 1 }, // Max Energy
+          { "Type": "Item", "TemplateId": "575062b524597720a31c09a1", "Count": 1 }, // Ice Green Tea
+        ]
+      },
+
+      // 1x Aquamari <= 1x KVASS + 1x Tar Cola + 1x Ice Green Tea
+      {
+        "EndProduct": "5c0fa877d174af02a012e1cf", // Aquamari
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "5e8f3423fd7471236e6e3b64", "Count": 1 }, // KVASS
+          { "Type": "Item", "TemplateId": "57514643245977207f2c2d09", "Count": 1 }, // Tar Cola
+          { "Type": "Item", "TemplateId": "575062b524597720a31c09a1", "Count": 1 }, // Ice Green Tea
+        ]
+      },
+
+      // 1x MRE <= 1x Can of beef stew (Large) + 1x Pack of instant noodles
+      {
+        "EndProduct": "590c5f0d86f77413997acfab", // MRE
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "59e35abd86f7741778269d82", "Count": 1 }, // Pack of sodium bicarbonate
+          { "Type": "Item", "TemplateId": "57347da92459774491567cf5", "Count": 1 }, // Can of beef stew (Large)
+          { "Type": "Item", "TemplateId": "656df4fec921ad01000481a2", "Count": 1 }, // Pack of instant noodles
+        ]
+      },
+
+      // 1x MRE <= 1x Can of squash spread + 1x Pack of instant noodles
+      {
+        "EndProduct": "590c5f0d86f77413997acfab", // MRE
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "59e35abd86f7741778269d82", "Count": 1 }, // Pack of sodium bicarbonate
+          { "Type": "Item", "TemplateId": "57347d8724597744596b4e76", "Count": 1 }, // Can of squash spread
+          { "Type": "Item", "TemplateId": "656df4fec921ad01000481a2", "Count": 1 }, // Pack of instant noodles
+        ]
+      },
+
+      // 1x OLOLO <= 1x Apple juice + 1x Grand juice + 1x Vita juice
+      {
+        "EndProduct": "62a0a043cf4a99369e2624a5", // OLOLO
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "59e35abd86f7741778269d82", "Count": 1 }, // Pack of sodium bicarbonate
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "57513f07245977207e26a311", "Count": 1 }, // Apple juice
+          { "Type": "Item", "TemplateId": "57513f9324597720a7128161", "Count": 1 }, // Grand juice
+          { "Type": "Item", "TemplateId": "57513fcc24597720a31c09a6", "Count": 1 }, // Vita juice
+        ]
+      },
+
+      // 1x OLOLO <= 1x Apple juice + 1x Grand juice + 1x Pineaple juice
+      {
+        "EndProduct": "62a0a043cf4a99369e2624a5", // OLOLO
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "59e35abd86f7741778269d82", "Count": 1 }, // Pack of sodium bicarbonate
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "57513f07245977207e26a311", "Count": 1 }, // Apple juice
+          { "Type": "Item", "TemplateId": "57513f9324597720a7128161", "Count": 1 }, // Grand juice
+          { "Type": "Item", "TemplateId": "544fb62a4bdc2dfb738b4568", "Count": 1 }, // Pineaple juice
+        ]
+      },
+
+      // 1x OLOLO <= 1x Apple juice + 1x Grand juice + 1x Pineaple juice
+      {
+        "EndProduct": "62a0a043cf4a99369e2624a5", // OLOLO
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "59e35abd86f7741778269d82", "Count": 1 }, // Pack of sodium bicarbonate
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "57513f07245977207e26a311", "Count": 1 }, // Apple juice
+          { "Type": "Item", "TemplateId": "57513fcc24597720a31c09a6", "Count": 1 }, // Vita juice
+          { "Type": "Item", "TemplateId": "544fb62a4bdc2dfb738b4568", "Count": 1 }, // Pineaple juice
+        ]
+      },
+
+      // 1x OLOLO <= 1x Apple juice + 1x Grand juice + 1x Pineaple juice
+      {
+        "EndProduct": "62a0a043cf4a99369e2624a5", // OLOLO
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "59e35abd86f7741778269d82", "Count": 1 }, // Pack of sodium bicarbonate
+          { "Type": "Tool", "TemplateId": "6389c6c7dbfd5e4b95197e68", "Count": 1 }, // Aquapeps water purification tablets
+          { "Type": "Item", "TemplateId": "57513f9324597720a7128161", "Count": 1 }, // Grand juice
+          { "Type": "Item", "TemplateId": "57513fcc24597720a31c09a6", "Count": 1 }, // Vita juice
+          { "Type": "Item", "TemplateId": "544fb62a4bdc2dfb738b4568", "Count": 1 }, // Pineaple juice
+        ]
+      },
+
+      // 2x Alyonka <= 1x Sugar
+      {
+        "EndProduct": "59e3577886f774176a362503",
+        "Count": 1,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Kitchen", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "59e35abd86f7741778269d82", "Count": 1 }, // Pack of sodium bicarbonate
+          { "Type": "Item", "TemplateId": "57505f6224597709a92585a9", "Count": 2 }, // Alyonka
+        ]
+      },
+    ],
+
+    // HEATING RECIPES
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    "Heating": [
+      {
+        "EndProduct":                   "5d6fc78386f77449d825f9dc", // Gunpowder "Eagle"
+        "Count":                        1,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Item", "TemplateId": "590c5a7286f7747884343aea", "Count": 2, }, // Gunpowder "Kite"
+        ]
+      },
+      {
+        "EndProduct":                   "5d6fc87386f77449db3db94e", // Gunpowder "Hawk"
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Item", "TemplateId": "5d6fc78386f77449d825f9dc", "Count": 3, }, // Gunpowder "Eagle"
+        ]
+      },
+      {
+        "EndProduct":                   "5fd20ff893a8961fc660a954", // .300 Blackout AP
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc78386f77449d825f9dc", "Count": 2, }, // Gunpowder "Eagle"
+          { "Type": "Item", "TemplateId": "64b8725c4b75259c590fa899", "Count": 200, } // .300 Blackout CBJ
+        ]
+      },
+      {
+        "EndProduct":                   "5c0d688c86f77413ae3407b2", // 9x39mm BP gs
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc78386f77449d825f9dc", "Count": 2, }, // Gunpowder "Eagle"
+          { "Type": "Item", "TemplateId": "61962d879bb3d20b0946d385", "Count": 200, } // 9x39mm PAB-9 gs
+        ]
+      },
+      {
+        "EndProduct":                   "5ba26835d4351e0035628ff5", // 4.6x30mm AP SX
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc78386f77449d825f9dc", "Count": 2, }, // Gunpowder "Eagle"
+          { "Type": "Item", "TemplateId": "5ba2678ad4351e44f824b344", "Count": 200, } // 4.6x30mm FMJ SX
+        ]
+      },
+      {
+        "EndProduct":                   "5c0d5e4486f77478390952fe", // 5.45x39mm PPBS gs Igolnik
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc78386f77449d825f9dc", "Count": 2, }, // Gunpowder "Eagle"
+          { "Type": "Item", "TemplateId": "56dfef82d2720bbd668b4567", "Count": 200, } // 5.45x39mm BP gs
+        ]
+      },
+      {
+        "EndProduct":                   "56dff026d2720bb8668b4567", // 5.45x39mm BP gs Igolnik
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc78386f77449d825f9dc", "Count": 2, }, // Gunpowder "Eagle"
+          { "Type": "Item", "TemplateId": "56dfef82d2720bbd668b4567", "Count": 200, } // 5.45x39mm BP gs
+        ]
+      },
+      {
+        "EndProduct":                   "601949593ae8f707c4608daa", // 5.56x45mm SSA AP
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc78386f77449d825f9dc", "Count": 2, }, // Gunpowder "Eagle"
+          { "Type": "Item", "TemplateId": "54527ac44bdc2d36668b4567", "Count": 200, } // 5.56x45mm M855A1
+        ]
+      },
+      {
+        "EndProduct":                   "59e690b686f7746c9f75e848", // 5.56x45mm M995
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc78386f77449d825f9dc", "Count": 2, }, // Gunpowder "Eagle"
+          { "Type": "Item", "TemplateId": "54527ac44bdc2d36668b4567", "Count": 200, } // 5.56x45mm M855A1
+        ]
+      },
+      {
+        "EndProduct":                   "601aa3d2b2bcb34913271e6d", // 7.62x39mm MAI AP
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 2 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc78386f77449d825f9dc", "Count": 2, }, // Gunpowder "Eagle"
+          { "Type": "Item", "TemplateId": "59e0d99486f7744a32234762", "Count": 200, } // 7.62x39mm BP gzh
+        ]
+      },
+      {
+        "EndProduct":                   "5efb0c1bd79ff02a1f5e68d9", // 7.62x51mm M993
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc87386f77449db3db94e", "Count": 2, }, // Gunpowder "Hawk"
+          { "Type": "Item", "TemplateId": "5a6086ea4f39f99cd479502f", "Count": 200, } // 7.62x51mm M61
+        ]
+      },
+      {
+        "EndProduct":                   "6768c25aa7b238f14a08d3f6", // 7.62x51mm M80A1
+        "Count":                        100,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc87386f77449db3db94e", "Count": 2, }, // Gunpowder "Hawk"
+          { "Type": "Item", "TemplateId": "5a6086ea4f39f99cd479502f", "Count": 200, } // 7.62x51mm M61
+        ]
+      },
+      {
+        "EndProduct":                   "5e023d48186a883be655e551", // 7.62x54mm R BS gs
+        "Count":                        50,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc87386f77449db3db94e", "Count": 2, }, // Gunpowder "Hawk"
+          { "Type": "Item", "TemplateId": "560d61e84bdc2da74d8b4571", "Count": 100, } // 7.62x54mm R SNB gzh
+        ]
+      },
+      {
+        "EndProduct":                   "68bad8376cb22acf1107a586", // 9.3x64mm 7N33
+        "Count":                        50,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc87386f77449db3db94e", "Count": 2, }, // Gunpowder "Hawk"
+          { "Type": "Item", "TemplateId": "68bac6ca653ee6b1e406d978", "Count": 100, } // 9.3x64mm FMJ
+        ]
+      },
+      {
+        "EndProduct":                   "5fc382a9d724d907e2077dab", // .338 Lapua Magnum AP
+        "Count":                        50,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc87386f77449db3db94e", "Count": 2, }, // Gunpowder "Hawk"
+          { "Type": "Item", "TemplateId": "5fc275cf85fd526b824a571a", "Count": 100, } // .338 Lapua Magnum FMJ
+        ]
+      },
+      {
+        "EndProduct":                   "67dc2648ba5b79876906a166", // .50 BMG M903 SLAP
+        "Count":                        50,
+        "ProductionTime":               5,
+        "NeedFuelForAllProductionTime": false,
+        "Requirements": [
+          { "Type": "Area", "AreaType": "Heating", "RequiredLevel": 3 },
+          { "Type": "Tool", "TemplateId": "5d1b317c86f7742523398392", "Count": 1, }, // Hand drill
+          { "Type": "Item", "TemplateId": "5d6fc87386f77449db3db94e", "Count": 2, }, // Gunpowder "Hawk"
+          { "Type": "Item", "TemplateId": "67dc255ee3028a8b120efc48", "Count": 100, } // .50 BMG M33
+        ]
+      }
+    ],
+
+    // BOOZE GENERATOR RECIPES
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    "BoozeGenerator": [
+
+      // 1x Bottle of Fierce Hatchling moonshine <= 2x Pack of sugar + 1x Canister with purified water
+      {
+        "EndProduct":                   "5d1b376e86f774252519444e",
+        "Count":                        1,
+        "ProductionTime":               1200,
+        "NeedFuelForAllProductionTime": false,
+        "Locked":                       false,
+        "Continuous":                   false,
+        "Requirements": [
+          { "Type": "Item", "TemplateId": "59e3577886f774176a362503", "Count": 2, }, // Pack of sugar
+          { "Type": "Item", "TemplateId": "5d1b33a686f7742523398398", "Count": 1, } // Canister with purified water
+        ]
+      }
+
+    ]
+  }
+}
+

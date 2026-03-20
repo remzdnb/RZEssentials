@@ -1,0 +1,133 @@
+{
+  // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  // TIER DEFINITIONS
+  //
+  // Maps tier names to background colors.
+  //
+  // Default    — Unassigned or garbage tier
+  // Notable    — Better than garbage
+  // Superior   — Good
+  // Excellent  — Very good
+  // Elite      — Best in slot
+  // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  // "dark" or "bright" (or you can make your own)
+  "Theme": "dark",
+
+  //
+  "ThemePresets": {
+    "dark": {
+      "Default":     "black",
+      "Notable":     "blue",
+      "Superior":    "violet",
+      "Excellent":   "tracerYellow",
+      "Elite":       "tracerRed",
+      "Situational": "#555555",
+      "Quest":       "green"
+    },
+    "bright": {
+      "Default":     "black",
+      "Notable":     "#0000bf",
+      "Superior":    "#7f00bf",
+      "Excellent":   "#bfbf00",
+      "Elite":       "#bf0000",
+      "Situational": "#888888",
+      "Quest":       "tracerGreen"
+    },
+    "verybright": {
+      "Default":     "#555555",
+      "Notable":     "#0000ff",
+      "Superior":    "#aa00ff",
+      "Excellent":   "#ffff00",
+      "Elite":       "#ff0000",
+      "Situational": "#cccccc",
+      "Quest":       "tracerGreen"
+    }
+  },
+
+  // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  // PRICE THRESHOLDS
+  // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  "PriceThresholds": [
+    { "MinPrice": 200000, "Tier": "Elite"     },
+    { "MinPrice": 90000, "Tier":  "Excellent" },
+    { "MinPrice": 60000,  "Tier": "Superior"  },
+    { "MinPrice": 30000,  "Tier": "Notable"   }
+  ],
+
+  // ── LOCALE PATCHER ────────────────────────────────────────────────────────
+
+  // Append [dmg:x/pen:x] to ammo item names
+  "AmmoNameEnrichment": {
+    "Enabled": true,
+    "ShowPrefixes": true,
+    "DamageThresholds": [
+      { "Min": 90, "Color": "#ff0000" },
+      { "Min": 70, "Color": "#ffff00" },
+      { "Min": 50, "Color": "#aa00ff" },
+      { "Min": 30, "Color": "#0000ff" }
+    ],
+    "PenetrationThresholds": [
+      { "Min": 60, "Color": "#ff0000" },
+      { "Min": 50, "Color": "#ffff00" },
+      { "Min": 40, "Color": "#aa00ff" },
+      { "Min": 30, "Color": "#0000ff" }
+    ]
+  },
+
+  // Show handbook price next to item name, per category
+  "HandbookPriceDisplay": {
+    "Enabled": true,
+    "Categories": {
+      "5448eb774bdc2d0a728b4567": true, // BarterItem
+      "543be5f84bdc2dd4348b456a": true, // Equipment
+      "5661632d4bdc2d903d8b456b": true, // StackableItem (Ammo, Money)
+      "543be6674bdc2df1348b4569": true, // FoodDrink
+      "543be5e94bdc2df1348b4568": true, // Key
+      "543be5664bdc2dd4348b4569": true, // Meds
+      "5447e0e74bdc2d3c308b4567": true, // SpecItem
+      "566162e44bdc2d3f298b4573": true, // CompoundItem (Containers, Equipment, Mods)
+      "5448fe124bdc2da5018b4567": true, // Mod
+      "5447e1d04bdc2dff2f8b4567": true, // Knife
+      "567849dd4bdc2d150f8b456e": true, // Map
+      "5448ecbe4bdc2d60728b4568": true, // Info
+      "543be6564bdc2df4348b4568": true, // ThrowWeap
+      "6759673c76e93d8eb20b2080": true  // Flyer
+    }
+  },
+
+  // Clear descriptions for items in the listed categories
+  "DescriptionCleanup": {
+    "Enabled": true,
+    "Categories": [
+      "5485a8684bdc2da71d8b4567", // Ammo
+      "644120aa86ffbe10ee032b6f"  // ArmorPlate
+    ]
+  },
+
+  // Show craft recipes in item descriptions
+  "EnableCraftInfo":   true,
+
+  // Show hideout construction requirements in item descriptions
+  "EnableHideoutInfo": true,
+
+  // Show barter trades in item descriptions
+  "EnableBarterInfo":  true,
+
+  // Show quest requirements in item descriptions
+  "EnableQuestInfo": true,
+}
+
+// SPT native background color values:
+// "default"       — grey
+// "blue"          — blue
+// "violet"        — violet/purple
+// "yellow"        — pale yellow
+// "tracerYellow"  — vivid gold
+// "red"           — red
+// "tracerRed"     — vivid red
+// "orange"        — renders as pale brown in-game
+// "green"         — green
+// "tracerGreen"   — neon green
+// "black"         — black

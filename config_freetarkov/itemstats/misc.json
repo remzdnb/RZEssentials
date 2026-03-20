@@ -1,0 +1,81 @@
+{
+  "Enabled": true,
+
+  "CategoryOverrides": {
+    "5448e53e4bdc2d60728b4567": { // Backpack
+      "Props": {
+        "speedPenaltyPercent":    0,
+        "mousePenalty":           0,
+        "weaponErgonomicPenalty": 0
+      }
+    }
+  },
+
+  "Overrides": {
+
+    // ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+    // ARMOR — example (6B43 body armor)
+    // Props: ArmorClass, BluntThroughput, Indestructibility, weaponErgonomicPenalty,
+    //        speedPenaltyPercent, mousePenalty, MaxDurability
+    // ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+    //"5c0e541586f7747fa54205c9": {
+    //  "Props": {
+    //    "ArmorClass":               6,
+    //    "BluntThroughput":          0.18,
+    //    "Indestructibility":        0.0,
+    //    "weaponErgonomicPenalty":   -4.0,
+    //    "speedPenaltyPercent":      -5.0,
+    //    "mousePenalty":             0.0,
+    //    "MaxDurability":            85.0
+    //  }
+    //},
+
+    // ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+    // AMMO — example (M855A1)
+    // Props: Damage, PenetrationPower, ArmorDamage, InitialSpeed,
+    //        FragmentationChance, RicochetChance, StackMaxSize
+    // ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+    //"54527ac44bdc2d36668b4567": {
+    //  "Props": {
+    //    "Damage":             55.0,
+    //    "PenetrationPower":   45,
+    //    "ArmorDamage":        50.0,
+    //    "InitialSpeed":       961.0,
+    //    "FragmentationChance": 0.5,
+    //    "StackMaxSize":       60
+    //  }
+    //},
+
+    // ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+    // WEAPON MOD — receiver/barrel example + slot filter expand
+    // Props: Ergonomics, Recoil, Accuracy, Weight, DurabilityBurnModificator
+    // ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+    //"618405198004cc50514c3594": {
+    //  "Props": {
+    //    "Ergonomics":               10.0,
+    //    "Recoil":                   -5.0,
+    //    "Weight":                   0.15,
+    //    "DurabilityBurnModificator": 1.0
+    //  },
+    //  "Slots": {
+    //    "mod_scope": {
+    //      "AddFilters":    ["someTPL", "anotherTPL"],
+    //      "RemoveFilters": ["blockedTPL"]
+    //    }
+    //  }
+    //},
+
+    // ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+    // KEY — example (Labs keycard)
+    // Props: MaximumNumberOfUsage (0 = unlimited)
+    // ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+    //"5c94bbff86f7747ee735c08a": {
+    //  "Props": { "MaximumNumberOfUsage": 0 }
+    //}
+
+  }
+}

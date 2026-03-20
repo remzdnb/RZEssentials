@@ -1,0 +1,20 @@
+{
+  "FreePostRaidHeal": true,
+  "NoRepairDegradation": true,
+  "UnlockAllOutfits": true,
+  "DisablePmcMailResponses": true,
+
+  // ───────────────────────────────────────────────────────────────────────────
+  // SPECIAL SLOTS CONFIG
+  //
+  // Controls which items can (or cannot) go into the 3 special slots.
+  // ───────────────────────────────────────────────────────────────────────────
+
+  "SpecialSlotsAllowlist": [
+    "5783c43d2459774bbe137486", // Simple Wallet
+    "60b0f6c058e0b0481a09ad11", // WZ Wallet
+  ],
+
+  "SpecialSlotsBlocklist": [
+  ]
+}

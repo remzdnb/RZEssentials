@@ -1,0 +1,39 @@
+{
+  // ENABLE/DISABLE THIS CONFIG FILE
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  "Enabled": true,
+
+  // CATEGORY OVERRIDES
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  "CategoryOverrides": {
+
+    // Injectors
+    //"5448f3a64bdc2d60728b456a": {"Props": { "MaxHpResource": 2 }},
+  },
+
+  // PER-TPL OVERRIDES
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  "Overrides": {
+
+    // Propital - Special casse
+    //"5c0e530286f7747fa1419862": {"Props": { "MaxHpResource": 3 }},
+
+    // CMS
+    "5d02778e86f774203e7dedbe": {"Props": { "MaxHpResource": 5 }},
+
+    // Surv-12
+    "5d02797c86f774203f38e30a": {"Props": { "MaxHpResource": 15 }},
+
+    // Ibuprofen painkillers
+    "5af0548586f7743a532b7e99": {"Props": { "MaxHpResource": 15 }},
+
+    // Vaseline balm
+    "5755383e24597772cb798966": {"Props": { "MaxHpResource": 6 }},
+
+    // Golden star balm
+    "5751a89d24597722aa0e8db0": {"Props": { "MaxHpResource": 10 }},
+
+    // Aluminum splint
+    "5af0454c86f7746bf20992e8": {"Props": { "MaxHpResource": 5 }},
+  }
+}

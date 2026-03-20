@@ -1,0 +1,105 @@
+{
+  // Enable/disable this config.
+  "Enabled": true,
+
+  // Per-tpl overrides.
+  "Overrides": {
+
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    // STASHES
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+    // Stash_Standard (10x30)
+    "566abbc34bdc2d92178b4576": { "Grids": { "0": { "CellsH": 10, "CellsV": 30 } } },
+    // Stash_LeftBehind (10x40)
+    "5811ce572459770cba1a34ea": { "Grids": { "0": { "CellsH": 10, "CellsV": 60 } } },
+    // Stash_PrepareForEscape (10x50)
+    "5811ce662459770f6f490f32": { "Grids": { "0": { "CellsH": 10, "CellsV": 90 } } },
+    // Stash_EdgeOfDarkness (10x68)
+    "5811ce772459770e9e5f9532": { "Grids": { "0": { "CellsH": 10, "CellsV": 120 } } },
+
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    // SECURE CONTAINERS
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+    // Pouch_Waist
+    "5732ee6a24597719ae0c0281": { "Grids": { "0": { "CellsH": 1, "CellsV": 1 } } },
+    // Pouch_Alpha
+    "544a11ac4bdc2d470e8b456a": { "Grids": { "0": { "CellsH": 2, "CellsV": 1 } } },
+    // Pouch_Beta
+    "5857a8b324597729ab0a0e7d": { "Grids": { "0": { "CellsH": 2, "CellsV": 2 } } },
+    // Pouch_Epsilon
+    "59db794186f77448bc595262": { "Grids": { "0": { "CellsH": 3, "CellsV": 2 } } },
+    // Pouch_Gamma
+    "5857a8bc2459772bad15db29": { "Grids": { "0": { "CellsH": 3, "CellsV": 3 } } },
+    // Pouch_Theta
+    "664a55d84a90fc2c8a6305c9": { "Grids": { "0": { "CellsH": 4, "CellsV": 3 } } },
+    // Pouch_Kappa
+    "5c093ca986f7740a1867ab12": { "Grids": { "0": { "CellsH": 4, "CellsV": 4 } } },
+    // Pouch_Kappa_Desecrated
+    "676008db84e242067d0dc4c9": { "Grids": { "0": { "CellsH": 5, "CellsV": 4 } } },
+
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    // SIMPLE CONTAINERS
+    // ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+    // Simple wallet                    4 slots  (2x2)
+    "5783c43d2459774bbe137486": { "Grids": { "0": { "CellsH": 2, "CellsV": 2 } } },
+    // WZ Wallet                        4 slots  (2x2)
+    "60b0f6c058e0b0481a09ad11": { "Grids": { "0": { "CellsH": 2, "CellsV": 2 } } },
+    // Gingy keychain                   4 slots  (2x2)
+    "62a09d3bcf4a99369e262447": { "Grids": { "0": { "CellsH": 2, "CellsV": 2 } } },
+    // Loui Peeton deluxe wallet        6 slots  (3x2)
+    "6937eccbfd921faceb0dfecd": { "Grids": { "0": { "CellsH": 3, "CellsV": 2 } } },
+    // Injector case                    9 slots  (3x3)
+    "619cbf7d23893217ec30b689": { "Grids": { "0": { "CellsH": 4, "CellsV": 4 } } },
+    // Keycard holder case              9 slots  (3x3)
+    "619cbf9e0a7c3a1a2731940a": { "Grids": { "0": { "CellsH": 4, "CellsV": 4 } } },
+    // Nut can                          9 slots  (3x3)
+    "693bfb50d5c25889e701d444": { "Grids": { "0": { "CellsH": 3, "CellsV": 3 } } },
+    // Documents case                   16 slots (4x4)
+    "590c60fc86f77412b13fddcf": { "Grids": { "0": { "CellsH": 4, "CellsV": 4 } } },
+    // Key tool                         16 slots (4x4)
+    "59fafd4b86f7745ca07e1232": { "Grids": { "0": { "CellsH": 6, "CellsV": 6 } } },
+    // S I C C organizational pouch    25 slots (5x5)
+    "5d235bb686f77443f4331278": { "Grids": { "0": { "CellsH": 6, "CellsV": 6 } } },
+    // Twitch rare dogtag case          25 slots (5x5)
+    "6937ecc3dbdccab44605fcf0": { "Grids": { "0": { "CellsH": 5, "CellsV": 5 } } },
+    // Toolbox (Discord Version)        36 slots (6x6)
+    "688b2dba67bf6fa26c07e918": { "Grids": { "0": { "CellsH": 6, "CellsV": 6 } } },
+    // Ammunition case                  49 slots (7x7)
+    "5aafbde786f774389d0cbc0f": { "Grids": { "0": { "CellsH": 8, "CellsV": 8 } } },
+    // Hot Rod beverage cooler bag      49 slots (7x7)
+    "6937ecd37713b904480013ac": { "Grids": { "0": { "CellsH": 8, "CellsV": 8 } } },
+    // Magazine case                    49 slots (7x7)
+    "5c127c4486f7745625356c13": { "Grids": { "0": { "CellsH": 8, "CellsV": 8 } } },
+    // Medicine case                    49 slots (7x7)
+    "5aafbcd986f7745e590fff23": { "Grids": { "0": { "CellsH": 8, "CellsV": 8 } } },
+    // Money case                       49 slots (7x7)
+    "59fb016586f7746d0d4b423a": { "Grids": { "0": { "CellsH": 8, "CellsV": 8 } } },
+    // Weapon case                      50 slots (5x10)
+    "59fb023c86f7746d0d4b423c": { "Grids": { "0": { "CellsH": 6, "CellsV": 11 } } },
+    // Grenade case                     64 slots (8x8)
+    "5e2af55f86f7746d4159f07c": { "Grids": { "0": { "CellsH": 8, "CellsV": 8 } } },
+    // Item case                        64 slots (8x8)
+    "59fb042886f7746c5005a7b2": { "Grids": { "0": { "CellsH": 9, "CellsV": 9 } } },
+    // Mr. Holodilnick thermal bag      64 slots (8x8)
+    "5c093db286f7740a1b2617e3": { "Grids": { "0": { "CellsH": 10, "CellsV": 10 } } },
+    // Key case                         77 slots (11x7)
+    "67d3ed3271c17ff82e0a5b0b": { "Grids": { "0": { "CellsH": 11, "CellsV": 7 } } },
+    // Streamer item case               77 slots (7x11)
+    "66bc98a01a47be227a5e956e": { "Grids": { "0": { "CellsH": 7, "CellsV": 11 } } },
+    // T H I C C Weapon case            90 slots (6x15)
+    "5b6d9ce188a4501afc1b2b25": { "Grids": { "0": { "CellsH": 7, "CellsV": 16 } } },
+    // Ballistic plate case             96 slots (8x12)
+    "67600929bd0a0549d70993f6": { "Grids": { "0": { "CellsH": 8, "CellsV": 12 } } },
+    // Dogtag case                      100 slots (10x10)
+    "5c093e3486f77430cb02e593": { "Grids": { "0": { "CellsH": 12, "CellsV": 12 } } },
+    // Lucky Scav Junk box              196 slots (14x14)
+    "5b7c710788a4506dec015957": { "Grids": { "0": { "CellsH": 16, "CellsV": 16 } } },
+    // T H I C C item case              196 slots (14x14)
+    "5c0a840b86f7742ffa4f2482": { "Grids": { "0": { "CellsH": 15, "CellsV": 15 } } },
+    // Lucky DEVELOPER junkbox          240 slots (20x12)
+    "5c0a5f6c86f774753654890e": { "Grids": { "0": { "CellsH": 20, "CellsV": 12 } } },
+  }
+}

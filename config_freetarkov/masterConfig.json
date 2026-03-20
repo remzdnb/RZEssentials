@@ -1,0 +1,20 @@
+{
+  // Force all assort prices to 1 rouble, ignoring all price config.
+  "EnableDevMode": false,
+
+  // Enable verbose logging.
+  "EnableDevLogs": true,
+
+  "Channels": {
+    "Economy":      true,
+    "ItemContext":  true,
+    "ItemStats":    true,
+    "Hideout":      true,
+    "Traders":      true,
+    "Profiles":     false,
+    "Raids":        false,
+    "Loot":         true,
+    "MiscSettings": false,
+    "UI":           false
+  }
+}

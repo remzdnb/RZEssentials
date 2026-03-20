@@ -1,0 +1,195 @@
+{
+  // ENABLE/DISABLE THIS CONFIG FILE
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  "Enabled": true,
+
+  // CATEGORY OVERRIDES
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  "CategoryOverrides": {},
+
+  // PER-TPL OVERRIDES
+  // ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  "Overrides": {
+
+    // Death Shadow lightweight armored mask
+    "6570aead4d84f81fd002a033": {
+      "Props": {
+        "armorClass": 3,
+        "BluntThroughput": 0.198,
+        "mousePenalty": 0,
+        "speedPenaltyPercent": 0,
+        "weaponErgonomicPenalty": -4
+      }
+    },
+    // Death Shadow lightweight armored mask (Gold)
+    "68a9b821cdf661cc5a0626c6": {
+      "Props": {
+        "armorClass": 3,
+        "BluntThroughput": 0.198,
+        "mousePenalty": 0,
+        "speedPenaltyPercent": 0,
+        "weaponErgonomicPenalty": -4
+      }
+    },
+    // Death Shadow lightweight armored mask (Gray)
+    "68a9b852cdf661cc5a0626c9": {
+      "Props": {
+        "armorClass": 3,
+        "BluntThroughput": 0.198,
+        "mousePenalty": 0,
+        "speedPenaltyPercent": 0,
+        "weaponErgonomicPenalty": -4
+      }
+    },
+    // Death Shadow lightweight armored mask (White)
+    "68a9b873a4b28d56c80a1818": {
+      "Props": {
+        "armorClass": 3,
+        "BluntThroughput": 0.198,
+        "mousePenalty": 0,
+        "speedPenaltyPercent": 0,
+        "weaponErgonomicPenalty": -4
+      }
+    },
+    // Atomic Defense CQCM up armored ballistic mask (Black)
+    "657089638db3adca1009f4ca": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Smile)
+    "67a4b71ad3228756b6088ee2": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Stop Me)
+    "67a5c5b6dfdf568c9009af66": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Scars)
+    "67a5c5df782ce4655104db14": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Target)
+    "67a5c5f37f52620c5b05b4d6": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Skull)
+    "67a5c6068fcd9fb73f0752cf": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Demon)
+    "67a5c61c7f52620c5b05b4d8": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (El Día de Muertos)
+    "67a5c657782ce4655104db16": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Ping)
+    "688b3bfa1ed594eccd0c45ee": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Crash Tested)
+    "68a9a1223e1ee5a70504c126": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Demonic Face)
+    "68a9a15d73d52d47830759c9": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Loui Peeton)
+    "68d54d0525ac8590a8075ac3": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Toxic)
+    "68a9a0b01696fb8c1e0ee9cc": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+    // Atomic Defense CQCM ballistic mask (Blasted Ice)
+    "6936ff8734029a096c06f95a": {
+      "Props": {
+        "armorClass": 4,
+        "BluntThroughput": 0.198,
+        "mousePenalty": -3,
+        "speedPenaltyPercent": -1,
+        "weaponErgonomicPenalty": -2
+      }
+    },
+  }
+}

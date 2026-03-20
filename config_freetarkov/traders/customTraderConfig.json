@@ -1,0 +1,10 @@
+{
+  // ─────────────────────────────────────────────────────────────────────────
+  // CUSTOM TRADER — SABLE
+  // ─────────────────────────────────────────────────────────────────────────
+
+  "EnableCustomTrader": true,
+
+  // Image file — must be placed in the db/ folder of the mod.
+  "AvatarFile": "sable_01.png",
+}
